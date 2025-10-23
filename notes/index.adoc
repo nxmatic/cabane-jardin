@@ -27,9 +27,13 @@ Bienvenue dans l'espace de documentation du *Projet Cabane de Jardin*. Cette sec
 |Diagrammes PlantUML individuels (plan, élévations, coupes, détails)
 |link:../images/[Répertoire images/]
 
-|*Rendus 3D*
-|Perspectives SVG du projet (vue maison, latérale, arrière)
-|link:../perspective-cabane-maison.svg[Perspectives]
+|*Rendus SVG*
+|Perspectives 2D du projet (vue maison, latérale, arrière, plans)
+|link:../rendus/svg/[Répertoire SVG]
+
+|*Rendus SketchUp*
+|Modèles 3D prêts à importer (OBJ/DAE) + Instructions
+|link:../rendus/sketchup/[Modèles 3D] / link:import-sketchup-instructions.md[Instructions]
 |===
 
 == Notes Méthodologiques
@@ -93,9 +97,12 @@ git status
 === Navigation Rapide
 * *Documentation principale* : `cabane-jardin.adoc`
 * *Guide collaboration* : `notes/collaboration-copilot.adoc`
+* *Instructions SketchUp* : `notes/import-sketchup-instructions.md`
+* *Script export 3D* : `scripts/sketchup/export-sketchup.py`
 * *Historique Git* : `git log --oneline`
 * *Diagrammes sources* : `images/*.puml`
-* *Rendus visuels* : `*.svg`
+* *Rendus SVG* : `rendus/svg/*.svg`
+* *Modèles 3D* : `rendus/sketchup/*.{obj,dae}`
 
 == Workflow Recommandé
 

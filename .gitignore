@@ -1,3 +1,7 @@
+# Fichiers temporaires (non commités)
+# Note: Les rendus finalisés sont dans rendus/ et DOIVENT être commités
+# pour faciliter le partage et la collaboration
+
 # Flox cache et runtime
 .flox/run/
 .flox/cache/

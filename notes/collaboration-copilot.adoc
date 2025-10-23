@@ -98,6 +98,20 @@ Git commits structurés avec historique propre
 . *Fondations* : Enterrement direct → socles béton (durabilité)
 . *Polycarbonate* : Uniforme → hybride 20mm+10mm (optimisation)
 . *Espacement* : Inégal → équilibré 1,17m (harmonie)
+. *Organisation* : Fichiers épars → structure `rendus/svg/` et `rendus/sketchup/`
+
+=== ⚠️ Rappel Important - Gestion des Rendus
+
+[CAUTION]
+====
+**Lors de toute modification des spécifications techniques**, il est *essentiel* de :
+
+1. Régénérer les rendus SVG : `./generate-diagrams.sh`
+2. Régénérer les modèles 3D : `python scripts/sketchup/export-sketchup.py`
+3. Committer TOUS les rendus mis à jour : `git add rendus/`
+
+**Pourquoi ?** Les rendus dans `rendus/` sont partagés avec l'équipe (notamment pour SketchUp) et doivent rester synchronisés avec les spécifications JSON/AsciiDoc.
+====
 . *Porte* : 80cm → 117cm coulissante extérieure (confort)
 
 === Décisions Techniques Validées
