@@ -1,0 +1,20 @@
+@startuml
+!theme plain
+scale 1:50
+
+rectangle "Façade Avant - 350×210" as facade {
+  rectangle "Porte 80×190" as porte #lightblue
+  rectangle "Polycarbonate" as poly #lightyellow
+}
+
+' Structure
+rectangle "Plancher surélevé +10cm" as plancher #lightgray
+
+plancher -[hidden]-> facade
+
+note right of porte : Porte coulissante\n80cm × 190cm
+note top of facade : 3,50 m
+note right of facade : 2,10 m
+note right of plancher : +10 cm du sol
+
+@enduml

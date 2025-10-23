@@ -1,0 +1,26 @@
+# Flox cache et runtime
+.flox/run/
+.flox/cache/
+.flox/lib/
+.flox/log/
+
+# Fichiers temporaires PlantUML
+*.tmp
+*.log
+
+# Fichiers de sauvegarde
+*~
+*.bak
+*.backup
+
+# Fichiers VS Code spécifiques à l'utilisateur
+.vscode/settings.json
+
+# Fichiers macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db

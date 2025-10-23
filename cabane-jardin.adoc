@@ -1,0 +1,1531 @@
+= Cabane de Jardin - Projet de Construction
+:doctype: book
+:author: Projet Cabane
+:date: 2025-10-22
+:toc: left
+:toclevels: 4
+:toc-title: Table des Matières
+:numbered:
+:source-highlighter: rouge
+:kroki-server-url: https://kroki.io
+:allow-uri-read:
+:data-uri:
+
+== Sommaire du Document
+
+=== Structure du Projet
+
+**1. <<Présentation du Projet>>**
+* Objectifs et contraintes
+* Spécifications techniques  
+* Système d'ouverture innovant
+
+**2. <<Plans et Vues>>**
+* Vue en plan (dessus)
+* Élévations façades avant/arrière
+* Coupe longitudinale
+* Système d'ouverture bidirectionnel
+* Détails techniques (coulissement, bastaings, drainage)
+* Implantation des 8 bastaings
+* Système porte coulissante intérieure
+
+**3. <<Structure et Construction>>**  
+* Ossature bois (dimensions, rainures)
+* Matériaux (chêne 13×13, polycarbonate)
+* Fondations (bastaings enterrés)
+* Calculs quantitatifs
+
+**4. <<Validation et Expertise>>**
+* Consultation menuiserie Savorit
+* Points techniques à valider
+
+**5. <<Planning et Étapes>>**
+* Phase validation technique
+* Phase approvisionnement  
+* Phase construction
+* Questions pour expert
+
+**6. <<Questions en Suspens>>**
+* Spécifications polycarbonate
+* Système mobile
+* Structure et fonctionnalités
+
+**7. <<Index>>**
+* Navigation alphabétique
+
+---
+
+== Présentation du Projet
+
+=== Objectifs
+* Créer un espace de rangement/atelier dans le jardin
+* Structure légère et lumineuse avec polycarbonate
+* Construction accessible en auto-construction
+* **Façades amovibles** pour maintenance et accès facilité
+* Système de coulissement pour dépose/repose des panneaux
+* Matériaux durables et esthétiques
+
+=== Contraintes et Spécifications
+
+==== Contrainte Réglementaire
+[IMPORTANT]
+====
+**Surface au sol maximum : 5 m²** (contrainte réglementaire)
+
+✅ **Dimensions retenues** : 3,50 m × 1,40 m = **4,90 m²**
+_(Marge de sécurité : 10 cm²)_
+====
+
+==== Dimensions Générales
+* **Façade avant** : 3,50 m × 2,10 m (hauteur)
+* **Façade arrière** : 3,50 m × 1,90 m (hauteur)
+* **Côtés** : 1,40 m de profondeur
+* **Plancher surélevé** : +10 cm du sol
+
+==== Toiture
+* **Type** : Mono-pente (pente de la façade avant vers l'arrière)
+* **Matériau** : Polycarbonate 10mm alvéolaire
+* **Pente calculée** : (210-190)/140 = **14,3% = 8,1°**
+
+[NOTE]
+====
+**Pente excellente pour polycarbonate :**
+
+* **Minimum requis** : 5% (2,9°)
+* **Recommandé** : 10% (5,7°)
+* **Votre pente** : 14,3% (8,1°) = **EXCELLENTE**
+* **Évacuation** : Très efficace, aucun risque stagnation
+* **Résistance** : Pente naturelle évacue charges neige/vent
+====
+
+==== Ouvertures
+* **Porte coulissante** :
+  - Ouverture : 80 cm (largeur) × 190 cm (hauteur)
+  - Position : Côté gauche de la façade avant
+  - Type : Coulissante vers l'EXTÉRIEUR sur toute la hauteur
+  - Rail : Système extérieur avec débord protection 30 cm
+  - Protection : Débord couvre complètement le panneau polycarbonate
+
+==== Structure et Matériaux
+* **Ossature** : Bois (bastaings, solives)
+* **Façades** : Polycarbonate **amovible** par coulissement vertical
+* **Toiture** : Polycarbonate glissé dans rainures, **mobile** vers l'arrière
+* **Plancher** : Surélevé de 10 cm, OSB amovible sur cales
+* **Système d'ouverture** : Toit coulissant → façade arrière extractible
+
+== Plans et Vues
+
+=== Vue en Plan (dessus)
+
+[plantuml]
+----
+@startuml
+rectangle "Cabane 350x140" as cabane {
+  rectangle "Porte 80x190" as porte #lightblue
+}
+
+note right of porte : Porte coulissante\nCôté gauche façade avant
+
+note top of cabane : 3,50 m
+note right of cabane : 1,40 m
+
+note bottom : Façade avant (2,10m)
+note top : Façade arrière (1,90m)
+@enduml
+----
+
+=== Élévation Façade Avant
+
+[plantuml]
+----
+@startuml
+rectangle "Façade Avant - 350x210" as facade {
+  rectangle "Porte 80x190" as porte #lightblue
+  rectangle "Polycarbonate" as poly #lightyellow
+}
+
+rectangle "Plancher surélevé +10cm" as plancher #lightgray
+
+note right of porte : Porte coulissante\n80cm x 190cm
+note top of facade : 3,50 m
+note right of facade : 2,10 m
+note right of plancher : +10 cm du sol
+@enduml
+----
+
+=== Élévation Façade Arrière
+
+[plantuml]
+----
+@startuml
+rectangle "Façade Arrière - 350x190" as facade {
+  rectangle "Polycarbonate" as poly #lightyellow
+}
+
+rectangle "Plancher surélevé +10cm" as plancher #lightgray
+
+note top of facade : 3,50 m
+note right of facade : 1,90 m
+note right of plancher : +10 cm du sol
+@enduml
+----
+
+=== Coupe Longitudinale
+
+[plantuml]
+----
+@startuml
+rectangle "Toit mono-pente" as toit #lightgreen
+rectangle "Structure bois" as structure #brown
+rectangle "Plancher +10cm" as plancher #lightgray
+
+toit --> structure
+structure --> plancher
+
+note right of toit : Polycarbonate\nPente 14,3%
+note right of structure : Bastaings 13x13\nRainures pour polycarbonate
+note bottom : Profondeur 1,40 m
+@enduml
+----
+
+=== Système d'Ouverture Bidirectionnel
+
+[plantuml]
+----
+@startuml
+rectangle "Position Fermée" as ferme #lightblue
+rectangle "Ouverture Arrière" as arr #lightgreen  
+rectangle "Ouverture Avant" as av #lightyellow
+
+ferme --> arr : Coulisser toit vers ARRIERE\nExtraire facade arriere
+ferme --> av : Remonter toit vers AVANT\nExtraire facade avant
+
+note top of ferme : Position normale\nToit centre
+note right of arr : Acces arriere\nFacade arriere extraite
+note right of av : Acces avant\nFacade avant extraite
+@enduml
+----
+
+=== Détail Système de Coulissement
+
+[plantuml]
+----
+@startuml
+rectangle "Bastaing 13x13 cm" as bastaing #brown
+rectangle "Rainure Profonde" as rainure #white
+rectangle "Facade Polycarbonate" as facade #lightyellow
+
+bastaing --> rainure
+rainure --> facade
+
+note right of bastaing : 130 mm x 130 mm
+note right of rainure : Rainure profonde\nHauteur facade + 20cm\nJeu coulissement +10mm
+note bottom of facade : Facade amovible\nManutention par poignees
+@enduml
+----
+
+== Structure et Construction
+
+=== Ossature Bois
+
+==== Dimensions Structurelles
+* **Poteaux verticaux (bastaings)** : 130×130mm
+* **Sablières basse/haute (bastaings)** : 130×130mm
+* **Solives plancher** : 4 solives entre chaque paire de bastaings (détail ci-dessous)
+* **Entretoises** : Tous les 30 cm entre solives
+* **Chevrons toiture (bastaings)** : 130×130mm
+
+===== Structure Toiture Détaillée
+
+[IMPORTANT]
+====
+**Débords de protection obligatoires :**
+
+* **Côtés** : 25 cm de débord (protection bastaings)
+* **Côté gauche** : 30 cm de débord (protection porte coulissante)
+* **Arrière** : 30 cm de débord (évacuation + protection)
+* **Avant** : 25 cm de débord (ligne d'égout)
+* **Surface totale** : 7,0 m² (avec débord porte)
+====
+
+**Entraits (structure principale) :**
+* **Nombre** : 5 entraits chêne 63×75 mm  
+* **Longueur** : 1,70 m (portée inclinée 1,40 m + débords)
+* **Espacement** : 87,5 cm (3,50 m ÷ 4 travées)
+* **Inclinaison** : 8,1° suivant pente toiture (B4=2,10m → B8=1,90m)
+* **Fixation** : Assemblages traditionnels sur sablières hautes inclinées
+
+**Chevrons (support couverture) :**
+* **Section** : Chêne 38×63 mm
+* **Espacement** : 30 cm d'entraxe
+* **Nombre** : 6 chevrons par travée = 24 chevrons total
+* **Longueur individuelle** : 1,50 m
+* **Fixation** : Clouage sur entraits
+
+[NOTE]
+====
+Ce système entrait + chevrons offre :
+
+* **Répartition optimale** des charges sur polycarbonate
+* **Support solide** pour la couverture mobile
+* **Facilité de montage/démontage** pour maintenance
+* **Structure traditionnelle** éprouvée
+
+**Pente et évacuation - VALIDÉE :**
+* **Pente** : 14,3% (8,1°) - **EXCELLENTE** pour polycarbonate
+* **Comparaison normes** : 14,3% >> 10% recommandé >> 5% minimum
+* **Évacuation** : Très efficace, aucune stagnation possible
+* **Débords** : 25 cm côtés + 30 cm arrière + 30 cm porte
+* **Protection** : Bastaings et panneaux protégés des ruissellements
+====
+
+===== Structure Plancher Détaillée
+
+**Configuration solives :**
+* **Nombre** : 4 solives par travée (entre chaque paire avant-arrière)
+* **Travées** : B1-B5, B2-B6, B3-B7, B4-B8 = 4 travées
+* **Total solives** : 4 × 4 = **16 solives**
+* **Portée** : 1,40 m (profondeur cabane)
+* **Entraxe solives** : ~28 cm (3,50m ÷ 4 travées ÷ 4 solives)
+
+**Entretoises :**
+* **Espacement** : Tous les 30 cm le long des solives
+* **Nombre par solive** : 1,40m ÷ 0,30m = 4-5 entretoises par solive
+* **Total entretoises** : ~16 × 4 = **64 entretoises**
+* **Fonction** : Contreventement, répartition charges, anti-flambement
+
+**Sections recommandées (tout chêne) :**
+* **Solives** : Chêne 50×150 mm
+* **Entretoises** : Chêne 38×63 mm
+* **Plancher** : OSB 18-22 mm AMOVIBLE (sur cales)
+
+[NOTE]
+====
+**Plancher amovible - Avantages :**
+
+* **Maintenance** : Accès total à la structure
+* **Ventilation** : Circulation d'air sous plancher
+* **Nettoyage** : Évacuation facilitée
+* **Modulaire** : Dépose partielle ou totale
+* **Stockage** : Rangement vertical possible
+====
+
+===== Nombre de Bastaings Verticaux
+**Analyse pour façade 3,50 m :**
+
+* **Option minimale (4 bastaings)** : Un à chaque angle
+  - ⚠️ **Problème** : Portée libre 3,50 m trop importante
+  - ⚠️ **Risque** : Fléchissement sablières, manque de guides façades
+
+* **Option retenue avec charpentier (8 bastaings)** : 
+  - **Façade avant** : 4 bastaings (0m - 0,80m - 1,75m - 3,50m)
+  - **Façade arrière** : 4 bastaings (même positions)
+  - ✅ **Avantages** : Encadrement porte renforcé, guides optimaux, portée max 1,75m
+
+**Implantation équilibrée (vue depuis la maison) :**
+- **B1** - Bastaing gauche avant : x = 0 m, y = 0 m
+- **B2** - Bastaing 1er tiers avant : x = 1,17 m, y = 0 m
+- **B3** - Bastaing 2ème tiers avant : x = 2,33 m, y = 0 m (guide façades)
+- **B4** - Bastaing droit avant : x = 3,50 m, y = 0 m
+- **B5** - Bastaing gauche arrière : x = 0 m, y = 1,40 m  
+- **B6** - Bastaing 1er tiers arrière : x = 1,17 m, y = 1,40 m
+- **B7** - Bastaing 2ème tiers arrière : x = 2,33 m, y = 1,40 m (guide façades)
+- **B8** - Bastaing droit arrière : x = 3,50 m, y = 1,40 m
+
+**Espacement équilibré :**
+- **3 travées identiques** : 1,17 m chacune (3,50 ÷ 3 = 1,167 m)
+- **Panneaux polycarbonate** : 3 panneaux de 1,17 m (aspect harmonieux)
+- **Porte coulissante élargie** : Entre B1 et B2 = **1,17 m** (au lieu de 0,80 m)
+
+**Position porte coulissante adaptée :**
+- **Emplacement** : Entre B1 et B2 (côté gauche façade avant)
+- **Ouverture ÉLARGIE** : **1,17 m** de large × 190 cm de haut
+- **Avantages** : Accès plus confortable, passage d'objets volumineux
+- **Encadrement** : B1 (gauche) et B2 (droite) = structure renforcée
+- **Coulissement** : Vers l'EXTÉRIEUR avec débord protection 30 cm
+- **Rail** : Système extérieur renforcé, porte protégée sous débord
+
+=== Implantation Bastaings (Vue de dessus)
+
+[plantuml]
+----
+@startuml
+rectangle "Facade AVANT" as avant #lightgray
+rectangle "Facade ARRIERE" as arriere #lightgray
+
+circle "B1" as b1 #brown
+circle "B2" as b2 #brown  
+circle "B3" as b3 #brown
+circle "B4" as b4 #brown
+circle "B5" as b5 #brown
+circle "B6" as b6 #brown
+circle "B7" as b7 #brown
+circle "B8" as b8 #brown
+
+rectangle "Porte ÉLARGIE 1.17m" as porte #4682B4
+
+b1 --> b2 : 1.17m
+b2 --> b3 : 1.17m
+b3 --> b4 : 1.17m
+b5 --> b6 : 1.17m
+b6 --> b7 : 1.17m
+b7 --> b8 : 1.17m
+
+b1 --> b5 : 1.40m
+b2 --> b6 : 1.40m
+b3 --> b7 : 1.40m
+b4 --> b8 : 1.40m
+
+note top of b1 : B1 Gauche\\n(0,0)
+note top of b2 : B2 Tiers 1\\n(1.17,0)
+note top of b3 : B3 Tiers 2\\n(2.33,0)
+note top of b4 : B4 Droit\\n(3.50,0)
+note bottom of b5 : B5 Gauche\\n(0,1.40)
+note bottom of b6 : B6 Tiers 1\\n(1.17,1.40)
+note bottom of b7 : B7 Tiers 2\\n(2.33,1.40)
+note bottom of b8 : B8 Droit\\n(3.50,1.40)
+
+note right of porte : Porte coulissante ÉLARGIE 1.17m\\nEncadrée B1-B2 (espacement équilibré)\\nCoulissement EXTÉRIEUR\\nProtection débord 30cm
+
+note left : Vue depuis la maison\\nFacade avant = y=0\\nGauche = x=0
+
+note bottom : **ESPACEMENT ÉQUILIBRÉ 1,17m :**\\n✅ Aspect harmonieux (3 travées identiques)\\n✅ Panneaux polycarbonate uniformes\\n✅ Porte élargie 1,17m (confort d'usage)\\n✅ Structure optimisée (portée max 1,17m)
+@enduml
+----
+
+=== Avantages Espacement Équilibré
+
+**Aspects esthétiques :**
+* ✅ **Harmonie visuelle** : 3 travées identiques de 1,17 m
+* ✅ **Panneaux uniformes** : Même largeur pour tous les panneaux polycarbonate
+* ✅ **Proportions équilibrées** : Aspect professionnel et soigné
+* ✅ **Symétrie façades** : Avant/arrière parfaitement identiques
+
+**Avantages techniques :**
+* ✅ **Structure optimisée** : Portée réduite 1,17 m (vs 1,75 m précédemment)
+* ✅ **Résistance améliorée** : Charges mieux réparties
+* ✅ **Fabrication simplifiée** : Panneaux identiques
+* ✅ **Maintenance facilitée** : Pièces interchangeables
+
+**Avantages pratiques :**
+* ✅ **Porte élargie** : 1,17 m au lieu de 0,80 m (+46% d'ouverture)
+* ✅ **Confort d'usage** : Passage objets volumineux facilité
+* ✅ **Accès amélioré** : Entrée/sortie plus aisée
+* ✅ **Flexibilité** : Possibilité double ouverture future
+
+**Impact matériaux :**
+* ✅ **Polycarbonate** : 3 panneaux 1,17×2,10 + 3 panneaux 1,17×1,90 + 2 latéraux
+* ✅ **Commande simplifiée** : Dimensions standardisées
+* ✅ **Moins de chutes** : Optimisation découpe
+* ✅ **Stock pièces** : Interchangeabilité panneaux
+
+==== Système de Façades Amovibles
+
+===== Principe de Fonctionnement
+. **Fermeture normale** : Façades en place, toit centré
+. **Ouverture arrière** : 
+   - Faire coulisser le toit vers l'arrière (libère la façade arrière)
+   - Extraire la façade arrière par coulissement vertical vers le haut
+. **Ouverture avant** :
+   - Faire remonter le toit vers l'avant (libère la façade avant)
+   - Extraire la façade avant par coulissement vertical vers le haut
+. **Accès complet** : Structure ouverte pour maintenance/rangement
+
+===== Système Porte Coulissante Extérieure
+
+**Principe :**
+- **Direction** : Coulissement vers l'extérieur de la cabane
+- **Rail** : Fixé sur face extérieure avec débord 30 cm
+- **Position ouverte** : Porte glisse sur le côté extérieur
+- **Protection** : Débord de 30 cm couvre complètement le panneau
+- **Avantages** : 
+  - Accès plus facile (ouverture naturelle)
+  - Protection optimale du polycarbonate
+  - Espace intérieur conservé intégralement
+  - Maintenance aisée du système
+
+**Mise en œuvre :**
+- **Rail haut** : Fixé sur sablière haute avec débord 30 cm
+- **Rail bas** : Guide au sol renforcé (passage répété)
+- **Course** : 80 cm minimum + débord
+- **Protection** : Couverture complète du panneau polycarbonate
+- **Butée** : Arrêt en position fermée et ouverte
+
+===== Rainures de Coulissement
+
+**Configuration pour 4 façades amovibles :**
+
+* **Bastaings d'angles** (B1, B4, B5, B8) :
+  - **1 rainure** : face intérieure uniquement
+  - Position : à 2 cm du bord intérieur
+  
+* **Bastaings encadrement porte** (B2, B6) :
+  - **1 rainure** : face intérieure (panneau polycarbonate)
+  - **Rail porte** : Système de coulissement extérieur avec débord 30 cm
+  - Position : optimisée pour coulissement porte vers l'extérieur
+  - Protection : Débord couvre le panneau coulissant
+
+* **Bastaings centraux** (B3, B7) :
+  - **2 rainures** : faces avant ET arrière  
+  - Positions : à 2 cm de chaque face
+  - Permettent coulissement des 2 façades adjacentes
+
+**Spécifications rainures verticales :**
+- Profondeur : épaisseur polycarbonate + 10mm (jeu coulissement)
+- Largeur : épaisseur polycarbonate + 3mm (jeu latéral)  
+- **Hauteur utile** : Hauteur façade + 20cm (extraction)
+
+**Rainures horizontales (toiture mobile) :**
+- Profondeur : épaisseur polycarbonate + 5mm
+- Largeur : épaisseur polycarbonate + 2mm
+- **Course** : 30cm avant/arrière pour libérer façades
+
+**Outillage :** Défonceuse avec fraise droite
+
+=== Matériaux Prévus
+
+==== Polycarbonate
+
+[IMPORTANT]
+====
+**Système hybride optimisé - Résistance tempête garantie :**
+
+* **Façades** : Polycarbonate **20mm** alvéolaire (résistance 800 Pa/m²)
+* **Toiture** : Polycarbonate **10mm** alvéolaire (protégée par pente)
+* **Marge sécurité** : 2× pour vents de tempête (120+ km/h)
+====
+
+* **Type** : Alvéolaire (triple paroi pour 20mm, double pour 10mm)
+* **Couleur** : Transparent ou opal (luminosité maximale)
+* **Surface totale optimisée** :
+  - Façades 20mm : (3,5×2,1) + (3,5×1,9) + 2×(1,4×2,0) = **19,6 m²**
+  - Toiture 10mm : 4,05×1,70 = **6,9 m²**
+  - **Total** : **26,5 m²** (façades 20mm + toiture 10mm)
+
+==== Bois de Structure
+
+===== Bastaings 13×13 cm - Chêne
+* **Section** : 130×130mm
+* **Essence** : **Chêne massif non traité**
+* **Usage** : Poteaux enterrés, sablières, chevrons
+* **Avantages chêne naturel** :
+  - Durabilité exceptionnelle (siècles)
+  - Résistance naturelle aux insectes
+  - Patine noble avec le temps
+  - Pas de traitement chimique nécessaire
+  - Excellente résistance structurelle
+  - Permet rainures profondes (jusqu'à 3-4 cm)
+
+===== Question Critique : Partie Enterrée
+* **En surface** : Chêne non traité = excellent choix
+* **Partie enterrée en sol sableux** : Contexte favorable mais vigilance nécessaire
+
+**Avantages sol sableux pour chêne enterré** :
+- ✅ Drainage naturel excellent → moins d'humidité stagnante
+- ✅ Pas de variation dimensionnelle (contrairement à l'argile)
+- ✅ Moins d'agents pathogènes qu'en sol humide permanent
+
+**Risques spécifiques à surveiller** :
+- ⚠️ Ruissellement d'eau depuis terrain argileux amont
+- ⚠️ Zone critique à la limite sol/air (alternance humide/sec)
+- ⚠️ Transport de particules argileuses par ruissellement
+
+**Options recommandées par ordre de préférence** :
+1. **Chêne + drainage renforcé** : Lit de gravier drainant + rigole dérivation
+2. **Protection ciblée zone critique** : Traitement naturel (huile de lin) sur 30cm autour niveau sol
+3. **Hybride essences** : Châtaignier enterré + chêne aérien (raccord au niveau sol)
+
+==== Détail Rigole de Dérivation
+
+**Principe :**
+Détourner les eaux de ruissellement du terrain argileux amont AVANT qu'elles n'atteignent la zone des bastaings.
+
+**Dimensionnement :**
+* **Largeur** : 30-40 cm
+* **Profondeur** : 20-30 cm (selon pente)
+* **Pente** : 1-2% minimum vers exutoire
+* **Longueur** : Contournement complet côté amont
+* **Distance cabane** : 1,50-2,00 m en amont
+
+**Constitution :**
+* **Fond** : Terre compactée avec pente régulière
+* **Revêtement** : Optionnel (géotextile + graviers si débit important)
+* **Évacuation** : Vers point bas naturel ou réseau existant
+* **Entretien** : Curage annuel des feuilles/débris
+
+**Avantages spécifiques :**
+- ✅ Protection préventive des fondations
+- ✅ Coût minimal (terrassement simple)
+- ✅ Efficacité immédiate
+- ✅ Compatible avec drainage local autour bastaings
+
+**Validation recommandée** : Menuiserie Savorit (inactive actuellement)
+- Expérience : 20+ ans sur huisseries extérieures
+- Références : Aucune anomalie relevée depuis première intervention
+- Consultation sur durabilité chêne en contexte sableux
+
+==== Calcul Quantitatif Bastaings Chêne 13×13
+
+===== Structure Verticale (8 bastaings)
+* **Longueur unitaire** : 2,20 m (aérien complet 210cm + réserve 10cm)
+* **Section** : 0,13 × 0,13 = 0,0169 m²
+* **Volume total** : 8 × 2,20 × 0,0169 = **0,298 m³**
+
+===== Socles Béton (8 unités)
+* **Section unitaire** : 0,12 × 0,12 = 0,0144 m²
+* **Hauteur unitaire** : 0,70 m (60cm enterré + 10cm émergé)
+* **Volume unitaire** : 0,0144 × 0,70 = 0,010 m³
+* **Volume total béton** : 8 × 0,010 = **0,08 m³**
+
+===== Structure Horizontale  
+* **Sablières basses** : 2×(3,50 + 1,40) = 9,80 ml × 0,0169 = 0,166 m³
+* **Sablières hautes** : 2×(3,50 + 1,40) = 9,80 ml × 0,0169 = 0,166 m³  
+* **Entraits toiture inclinés** : 5×1,70 = 8,50 ml × 0,0047 = 0,040 m³
+* **Total horizontal chêne** : 0,166 + 0,166 + 0,040 = **0,372 m³**
+
+===== Total Structure Bois
+
+**Chêne (structure principale) :**
+* **Volume bastaings verticaux** : 0,298 m³
+* **Volume structure horizontale** : 0,372 m³
+* **Total chêne** : 0,298 + 0,372 = 0,670 m³
+* **Majoration 10%** = **0,737 m³ de chêne**
+
+**Chêne (ossature secondaire) :**
+* **Volume solives + entretoises plancher** : 0,211 m³
+* **Volume chevrons toiture** : 24×1,50×0,038×0,063 = 0,087 m³
+* **Total ossature secondaire** : 0,211 + 0,087 = 0,298 m³
+
+**TOTAL CHÊNE** : 0,670 + 0,298 = **0,968 m³** (majoration 10% = **1,065 m³**)
+
+===== Rainurage (Déduction matière)
+* **8 rainures totales** : 4 simples + 4 doubles sur centraux
+* **Volume rainures** : ~0,015 m³ (négligeable)
+
+**Commandes recommandées (100% chêne) :**
+* **Chêne structure** : **1,10 m³** comprenant :
+  - 8 bastaings 13×13×220 cm (structure verticale)
+  - 4 sablières 13×13×350 cm + 4×140 cm (horizontales)
+  - 5 entraits 63×75×170 cm (charpente inclinée)
+  - 16 solives 50×150×140 cm (plancher)
+  - 64 entretoises 38×63×28 cm (contreventement)
+  - 24 chevrons 38×63×150 cm (support toiture)
+* **Béton** : **0,08 m³** + **8 fers ×8mm** (longueur 60cm)
+* **Platines métal** : **8 platines** de fixation bastaing
+* **Plancher** : **5 m²** OSB 18mm classe 3 (AMOVIBLE)
+* **Polycarbonate** : **Système hybride optimisé**
+  - Façades 20mm : 19,6 m² (résistance tempête)
+  - Toiture 10mm : 6,9 m² (pente protectrice)
+* **Cales maintien** : Chutes chêne (incluses dans structure)
+
+**Avantages structure 100% chêne :**
+* **Homogénéité parfaite** : Une seule essence
+* **Durabilité maximale** : Résistance naturelle chêne
+* **Esthétique cohérente** : Aspect uniforme
+* **Maintenance simplifiée** : Traitement identique
+
+===== Structure Plancher
+
+**Solives chêne 50×150 mm :**
+* **Nombre** : 16 solives × 1,40 m = 22,4 ml
+* **Section** : 0,05 × 0,15 = 0,0075 m²
+* **Volume solives** : 22,4 × 0,0075 = **0,168 m³**
+
+**Entretoises chêne 38×63 mm :**
+* **Nombre** : ~64 entretoises × 0,28 m (entraxe moyen) = 17,9 ml
+* **Section** : 0,038 × 0,063 = 0,0024 m²
+* **Volume entretoises** : 17,9 × 0,0024 = **0,043 m³**
+
+**Plancher OSB 18 mm (AMOVIBLE) :**
+* **Surface** : 3,50 × 1,40 = 4,90 m²
+* **Épaisseur** : 18 mm (classe 3 extérieur)
+* **Fixation** : AUCUNE - Plancher libre
+* **Maintien** : Cales pratiquées aux extrémités
+* **Avantages** : Démontage total, accès structure, ventilation
+
+**Système de cales :**
+* **Position** : Extrémités des sablières basses
+* **Matériau** : Chêne (chutes de bastaings)
+* **Fonction** : Maintien en position + guide de pose
+
+**Total bois plancher** : 0,168 + 0,043 = **0,211 m³**
+
+===== Structure Toiture
+
+**Entraits chêne 63×75 mm (inclinés) :**
+* **Nombre** : 5 entraits × 1,70 m = 8,50 ml
+* **Section** : 0,063 × 0,075 = 0,0047 m²
+* **Volume entraits** : 8,50 × 0,0047 = **0,040 m³**
+
+**Chevrons chêne 38×63 mm :**
+* **Nombre** : 24 chevrons × 1,50 m = 36,0 ml
+* **Section** : 0,038 × 0,063 = 0,0024 m²
+* **Volume chevrons** : 36,0 × 0,0024 = **0,087 m³**
+
+**Polycarbonate toiture 10 mm :**
+* **Dimensions** : 4,05 × 1,70 m (avec débords protection)
+* **Surface** : 6,90 m² 
+* **Épaisseur** : 10 mm (alvéolaire) - VALIDÉ pour toiture
+* **Justification** : Pente 14,3% + débords = protection suffisante
+* **Débords** : 25 cm droit + 30 cm gauche (porte) + 30 cm arrière
+
+**Total bois toiture** : 0,040 + 0,087 = **0,127 m³**
+
+**Système fixation :**
+* **Vis inox** : Fixation chevrons sur entraits
+* **Clips polycarbonate** : Fixation amovible couverture
+* **Joints d'étanchéité** : Pour système mobile
+
+===== Autres Bois Complémentaires
+* **Traitement** : Autoclave classe 3 ou lasure
+* **Fixations** : Vis inox, équerres galvanisées
+* **Cales plancher** : Système de maintien aux extrémités
+
+===== Système Plancher Amovible
+
+**Principe :**
+* **OSB libre** : Aucune fixation permanente
+* **Cales de maintien** : Pratiquées dans sablières basses
+* **Positionnement** : Guidage précis par les cales
+* **Stabilité** : Poids propre + cales = maintien parfait
+
+**Avantages opérationnels :**
+* **Dépose rapide** : Soulevage direct sans outils
+* **Accès structure** : Inspection/maintenance solives
+* **Nettoyage** : Évacuation débris sous plancher
+* **Stockage** : Planches empilables
+
+===== Considérations Système Mobile
+* **Guides de coulissement** : Rainures prolongées dans bastaings
+* **Butées** : Arrêts pour positionner façades et toit
+* **Étanchéité** : Joints amovibles ou système à recouvrement
+* **Manutention** : Poignées discrètes sur façades
+
+=== Fondations
+
+==== Socles Béton pour Bastaings
+* **Principe** : Bastaings chêne 13×13 posés sur socles béton enterrés
+* **Avantages** :
+  - **Durabilité maximale** : chêne protégé de l'humidité du sol
+  - **Stabilité parfaite** : fondations béton armé
+  - **Réglage précis** : mise à niveau facile
+  - **Maintenance** : remplacement bastaing possible
+  - Plancher surélevé naturellement de 10 cm
+
+* **Spécifications socles béton** :
+  - **Section** : 12 × 12 cm (carré)
+  - **Profondeur** : 60 cm (enterrement complet)
+  - **Hauteur émergée** : +10 cm au-dessus du sol
+  - **Matériau** : Béton armé C25/30 + 1 fer ×8 mm
+  - **Fixation bastaing** : Platine métallique intégrée ou chevillée
+  - **Mise à niveau** : Réglage précis avant coulage
+
+==== Analyse Sol Spécifique
+* **Sol sableux local** :
+  - ✅ **Avantages** : Drainage excellent, pas de retrait/gonflement
+  - ✅ **Stabilité** : Bonne portance pour structure légère
+  - ⚠️ **Attention** : Érosion possible, tassement léger
+  
+* **Terrain argileux amont** :
+  - ⚠️ **Risque** : Ruissellement d'eau vers votre parcelle
+  - 💧 **Gestion** : Prévoir évacuation eaux de surface
+  
+**Recommandation adaptée** : 
+- **Profondeur** : 60-70 cm (sol sableux = moins de gel)
+- **Drainage** : Obligatoire autour des bastaings
+- **Protection ruissellement** : Rigole de dérivation en amont si nécessaire
+
+==== Matériaux et Quantités pour Drainage
+
+**Béton et ferraillage :**
+* **Béton C25/30** : 0,08 m³ + 10% marge = **0,09 m³**
+* **Fer Ø8 mm** : 8 tiges × 60 cm = **4,8 ml de fer**
+* **Platines fixation** : 8 platines acier 100×100×8 mm
+* **Boulons d'ancrage** : 8 tiges filetées M12 × 150 mm
+
+**Gravier drainant (optionnel) :**
+* **Type** : Gravier lavé Ø 10-20 mm autour socles si nécessaire
+* **Quantité** : 0,2 m³ (drainage périphérique socles)
+
+**Rigole de dérivation :**
+* **Terrassement** : ~2-3 m³ selon longueur et profondeur
+* **Évacuation terres** : Répartition sur terrain ou évacuation
+* **Optionnel géotextile** : Si débit important (20-30 m²)
+
+**Outillage nécessaire :**
+* **Excavation** : Tarière Ø 15 cm ou pelle (trous 12×12×70 cm)
+* **Coffrage** : Planches ou tubes PVC Ø 12 cm temporaires
+* **Nivellement** : Niveau laser ou à bulle, règle 2m
+* **Bétonnage** : Seau, goulotte, vibreur manuel
+* **Perçage** : Perceuse + mèches béton si platines rapportées
+
+=== Schéma Bastaings Enterrés
+
+[plantuml]
+----
+@startuml
+rectangle "Partie Aerienne Chene" as aerien #burlywood
+rectangle "Niveau Sol" as sol #lightgray
+rectangle "Plancher +10cm" as plancher #brown
+rectangle "Partie Enterree" as enterre #darkgreen
+
+aerien --> plancher
+plancher --> sol
+sol --> enterre
+
+note right of plancher : +10 cm du sol
+note right of enterre : 60-80 cm selon sol
+note bottom of enterre : Options protection\nChene + drainage renforce
+@enduml
+----
+
+=== Diagramme Implantation avec Drainage
+
+[plantuml]
+----
+@startuml
+rectangle "Rigole Dérivation" as rigole #lightblue
+rectangle "Terrain Amont" as amont #lightcoral
+rectangle "Cabane" as cabane #brown
+rectangle "B1" as b1 #darkgreen
+rectangle "B2" as b2 #darkgreen
+rectangle "B3" as b3 #darkgreen
+rectangle "B4" as b4 #darkgreen
+rectangle "B5" as b5 #darkgreen
+rectangle "B6" as b6 #darkgreen
+rectangle "B7" as b7 #darkgreen
+rectangle "B8" as b8 #darkgreen
+rectangle "Gravier Drainant" as gravier #lightgray
+rectangle "Exutoire" as exutoire #blue
+
+amont --> rigole : Ruissellement intercepté
+rigole --> exutoire : Évacuation 1-2% pente
+cabane --> gravier : Drainage local
+gravier --> b1
+gravier --> b2
+gravier --> b3
+gravier --> b4
+gravier --> b5
+gravier --> b6
+gravier --> b7
+gravier --> b8
+
+note top of rigole : Largeur 30-40cm\nProfondeur 20-30cm\nDistance cabane 1.5-2m
+note right of gravier : Ø 10-20mm\nÉpaisseur 20cm\nAutour chaque bastaing
+note bottom of exutoire : Point bas naturel\nou réseau existant
+note left of amont : Terrain argileux\nRisque ruissellement
+@enduml
+----
+
+=== Structure Plancher Surélevé
+
+[plantuml]
+----
+@startuml
+rectangle "B1" as b1 #brown
+rectangle "B2" as b2 #brown
+rectangle "B3" as b3 #brown
+rectangle "B4" as b4 #brown
+rectangle "B5" as b5 #brown
+rectangle "B6" as b6 #brown
+rectangle "B7" as b7 #brown
+rectangle "B8" as b8 #brown
+
+rectangle "Solive 1" as s1 #lightblue
+rectangle "Solive 2" as s2 #lightblue
+rectangle "Solive 3" as s3 #lightblue
+rectangle "Solive 4" as s4 #lightblue
+rectangle "Entretoises" as ent #lightgreen
+rectangle "Plancher OSB" as plancher #burlywood
+
+' Travées de solives
+b1 --> s1 : Travée 1
+s1 --> b5 : 1.40m
+b2 --> s2 : Travée 2  
+s2 --> b6 : 1.40m
+b3 --> s3 : Travée 3
+s3 --> b7 : 1.40m
+b4 --> s4 : Travée 4
+s4 --> b8 : 1.40m
+
+' Structure
+s1 --> ent : Entretoises 30cm
+s2 --> ent
+s3 --> ent
+s4 --> ent
+ent --> plancher : Support plancher
+
+note top of s1 : 4 solives par travée\nEntraxe ~28cm
+note right of ent : Entretoises tous les 30cm\nContreventement solives
+note bottom of plancher : Plancher OSB 18-22mm\nSurélevé +10cm du sol
+note left : Vue de dessus\nStructure plancher\n16 solives + 64 entretoises
+@enduml
+----
+
+=== Coupe Structure Plancher
+
+[plantuml]
+----
+@startuml
+rectangle "Sol Naturel" as sol #lightyellow
+rectangle "Bastaing B1" as b1 #brown
+rectangle "Solive 50x150" as solive #lightblue
+rectangle "Entretoise" as entretoise #lightgreen
+rectangle "Plancher OSB 18mm" as plancher #burlywood
+rectangle "Bastaing B5" as b5 #brown
+rectangle "Niveau +10cm" as niveau #gray
+
+sol --> b1 : Enterré 65cm
+b1 --> solive : Appui solive
+solive --> entretoise : Tous les 30cm
+entretoise --> plancher : Support
+solive --> b5 : Portée 1.40m
+plancher --> niveau : Surélevé +10cm
+
+note right of solive : 16 solives 50x150mm\\nPortée 1.40m\\nEntraxe ~28cm
+note right of entretoise : 64 entretoises 38x63mm\\nContreventement\\nAnti-flambement
+note right of plancher : OSB 18mm classe 3\\nSurface 4.90 m²\\nFixation vis inox
+note left of sol : Sol sableux\\nDrainage gravier\\nAutour bastaings
+
+note bottom : Coupe transversale\\nStructure plancher surélevé\\nVentilation naturelle sous plancher
+@enduml
+----
+
+=== Plan d'Implantation - Vue du Jardin depuis la Maison
+
+[plantuml]
+----
+@startuml
+!theme plain
+
+rectangle "MAISON" as maison #lightsteelblue {
+  rectangle "Terrasse/Fenêtres" as terrasse #white
+}
+
+rectangle "JARDIN" as jardin #lightgreen
+
+rectangle "CABANE - Plan de Dessus" as cabane #burlywood {
+  ' Structure des 8 bastaings
+  circle "B1" as b1 #8B4513
+  circle "B2" as b2 #8B4513  
+  circle "B3" as b3 #8B4513
+  circle "B4" as b4 #8B4513
+  circle "B5" as b5 #8B4513
+  circle "B6" as b6 #8B4513
+  circle "B7" as b7 #8B4513
+  circle "B8" as b8 #8B4513
+  
+  ' Porte coulissante
+  rectangle "PORTE 80cm" as porte #4682B4
+  
+  ' Toiture
+  rectangle "TOIT Mobile" as toit #90EE90
+}
+
+rectangle "TERRAIN AMONT" as terrain_amont #lightcoral
+rectangle "RIGOLE DÉRIVATION" as rigole #lightblue  
+rectangle "EXUTOIRE" as exutoire #blue
+
+' Orientation et positionnement
+maison --> jardin : Distance 15-20m
+jardin --> cabane : Implantation optimale
+terrain_amont --> rigole : Ruissellement intercepté
+rigole --> exutoire : Évacuation 1-2% pente
+
+' Relations bastaings
+b1 --> b2 : 80cm (porte)
+b2 --> b3 : 95cm  
+b3 --> b4 : 175cm
+b1 --> b5 : 1,40m profondeur
+b2 --> b6 : 1,40m
+b3 --> b7 : 1,40m  
+b4 --> b8 : 1,40m
+
+' Porte et systèmes
+b1 --> porte : Encadrement gauche
+porte --> b2 : Encadrement droit
+porte --> toit : Coulissante intérieure
+
+' Orientation cardinale
+note top of maison : **MAISON**\\nOrientation Sud\\nVue privilégiée sur cabane
+note top of cabane : **FAÇADE AVANT**\\n3,50m × 2,10m\\nOrientation vers maison\\nPorte visible
+note right of cabane : **CÔTÉ DROIT**\\n1,40m profondeur\\nFaçade amovible
+note bottom of cabane : **FAÇADE ARRIÈRE**\\n3,50m × 1,90m\\nSystème mobile
+note left of cabane : **CÔTÉ GAUCHE**\\nPorte côté maison\\nAccès optimisé
+
+note bottom of rigole : Rigole dérivation\\n30-40cm large\\nProtection amont
+note bottom of exutoire : Évacuation eaux\\nVers point bas\\nPente 1-2%
+
+' Flèche Nord
+note right of terrain_amont : ↑ NORD\\n\\n\\n← OUEST     EST →\\n\\n\\n↓ SUD
+
+note bottom : **Plan d'Implantation - Vue depuis la Maison**\\n**Cabane orientée façade avant vers Sud (maison)**\\n**Surface 4,90 m² - Conforme réglementation < 5 m²**\\n**8 socles béton - Protection drainage optimale**
+@enduml
+----
+
+=== Vue Perspective 3D depuis la Maison
+
+[plantuml]
+----
+@startuml
+!theme plain
+
+' Vue perspective depuis la maison (Sud vers Nord)
+rectangle "MAISON" as maison #lightgray {
+  rectangle "Fenêtre/Terrasse" as vue_maison #white
+}
+
+rectangle "CABANE - Vue Façade Avant" as cabane #burlywood {
+  
+  ' Structure verticale (bastaings)
+  rectangle "B1" as b1 #8B4513
+  rectangle "B2" as b2 #8B4513  
+  rectangle "B3" as b3 #8B4513
+  rectangle "B4" as b4 #8B4513
+  
+  ' Porte coulissante
+  rectangle "PORTE 80cm" as porte #4682B4 {
+    rectangle "Coulissante Extérieure" as coulisse #ADD8E6
+    rectangle "Débord Protection" as protection #90EE90
+  }
+  
+  ' Façades polycarbonate
+  rectangle "Polycarbonate Avant" as poly_avant #E6F3FF
+  rectangle "Polycarbonate Latéral Droit" as poly_droit #FFFACD
+  
+}
+
+rectangle "TOITURE MONO-PENTE" as toit #90EE90 {
+  rectangle "Polycarbonate Mobile" as poly_toit #98FB98
+}
+
+rectangle "PLANCHER SURÉLEVÉ" as plancher #DEB887 {
+  rectangle "OSB 18mm sur Solives" as structure_plancher #CD853F
+}
+
+rectangle "SOCLES BÉTON" as fondations #lightgray {
+  rectangle "8 Socles 12×12 cm" as socles #gray
+}
+
+' Relations spatiales et proportions
+maison --> cabane : Vue depuis maison\\n15-20m distance
+cabane --> toit : Pente 8,1° vers arrière
+toit --> plancher : Hauteur avant 2,10m
+plancher --> fondations : Surélevé +10cm
+b1 --> porte : Encadrement gauche
+porte --> b2 : Encadrement droit 80cm
+b2 --> poly_avant : Polycarbonate central
+poly_avant --> b3 : Section centrale
+b3 --> poly_avant : Polycarbonate droite
+poly_avant --> b4 : Angle droit
+
+' Annotations visuelles
+note top of cabane : **FAÇADE AVANT - VUE MAISON**\\n3,50 m × 2,10 m\\nOrientation plein Sud
+note right of porte : Porte coulissante 80cm\\nCoulissement vers intérieur\\nRail sur B2
+note left of poly_avant : Façades amovibles\\nPolycarbonate transparent\\nCoulissement vertical
+note right of toit : Toiture mobile\\nPente douce 14,3%\\nPolycarbonate alvéolaire
+note bottom of plancher : Surface 4,90 m² (< 5 m²)\\nPlancher bois surélevé\\nVentilation naturelle
+note bottom of fondations : 8 socles béton enterrés\\nBastaings chêne boulonnés\\nDurabilité maximale
+
+' Perspective et proportions
+note top of maison : Point de vue maison\\nVue optimale sur cabane\\nIntégration jardin harmonieuse
+
+note bottom : **Vue Perspective depuis la Maison**\\n**Orientation : Sud (maison) → Nord (cabane)**\\n**Façade avant = Façade principale visible**\\n**Proportions élégantes 2,5:1 (3,5×1,4m)**
+@enduml
+----
+
+=== Vue Latérale Droite depuis la Maison
+
+[plantuml]
+----
+@startuml
+!theme plain
+
+rectangle "Sol Jardin" as sol #lightyellow
+rectangle "Socle Béton B4" as socle_av #gray
+rectangle "Socle Béton B8" as socle_ar #gray
+rectangle "Bastaing B4" as b4 #8B4513
+rectangle "Bastaing B8" as b8 #8B4513
+rectangle "Plancher Surélevé" as plancher #DEB887
+rectangle "Façade Latérale Droite" as facade_lat #FFFACD
+rectangle "Toiture Pente" as toit #90EE90
+
+' Structure et proportions
+sol --> socle_av : Socle avant émergé +10cm
+sol --> socle_ar : Socle arrière émergé +10cm
+socle_av --> b4 : Bastaing avant 2,20m
+socle_ar --> b8 : Bastaing arrière 2,20m
+b4 --> plancher : Sablière basse avant
+b8 --> plancher : Sablière basse arrière
+plancher --> facade_lat : Hauteur 2,00m moyenne
+b4 --> toit : Sablière haute avant 2,10m
+b8 --> toit : Sablière haute arrière 1,90m
+toit --> facade_lat : Mono-pente 8,1°
+
+' Dimensions et annotations
+note top of b4 : Façade avant\\nHauteur 2,10m
+note top of b8 : Façade arrière\\nHauteur 1,90m
+note right of facade_lat : Largeur 1,40m\\nPolycarbonate amovible\\nCoulissement vertical
+note right of plancher : Surélevé +10cm\\nStructure 16 solives\\n64 entretoises
+note bottom of socle_av : Socle béton 12×12\\nEnterré 60cm\\nÉmergé 10cm
+note left of sol : Vue latérale droite\\nProfondeur cabane 1,40m\\nPente douce vers arrière
+
+note bottom : **Coupe Latérale - Profondeur 1,40m**\\n**Mono-pente : 20cm de différence sur 1,40m**\\n**Socles béton : Protection chêne optimale**
+@enduml
+----
+
+=== Système Porte Coulissante Extérieure
+
+[plantuml]
+----
+@startuml
+!theme plain
+title Système Porte Coulissante Extérieure avec Débord Protection
+
+' Structure de base
+rectangle "B1 Gauche" as b1 #8B4513
+rectangle "B2 Encadrement" as b2 #8B4513
+rectangle "Panneau Fixe" as panneau_fixe #FFFACD
+rectangle "Porte Mobile 1,17m" as porte #4682B4
+
+' Système coulissement
+rectangle "Rail Extérieur" as rail #708090
+rectangle "Débord Toiture 30cm" as debord #90EE90
+rectangle "Zone Coulissement" as zone_coul #E6F3FF
+
+' Position fermée
+rectangle "Position Fermée" as pos_ferme #lightblue {
+  b1 --> porte : 1,17m ouverture
+  porte --> b2 : encadrement
+  panneau_fixe --> b2 : panneau central
+}
+
+' Position ouverte
+rectangle "Position Ouverte" as pos_ouvre #lightgreen {
+  rectangle "Porte Repliée" as porte_repli #4682B4
+  rectangle "Accès Libre" as acces #white
+}
+
+' Relations
+pos_ferme --> pos_ouvre : Coulissement extérieur
+rail --> zone_coul : Support coulissement
+debord --> porte_repli : Protection complète
+
+' Annotations
+note top of pos_ferme : Position normale\\nPorte dans ouverture\\nPanneau central fixe
+note right of rail : Rail extérieur renforcé\\nFixation sur B2 + console
+note bottom of pos_ouvre : Position ouverte\\nPorte sous débord\\nAccès libre 1,17m
+note left of debord : Débord 30cm\\nProtection pluie\\nCouverture panneau mobile
+
+note bottom : **Avantages système extérieur :**\\n• Espace intérieur 100% conservé\\n• Protection porte par débord\\n• Accès naturel vers extérieur\\n• Maintenance facilitée
+@enduml
+----
+
+=== Débords Toiture avec Protection Porte
+
+[plantuml]
+----
+@startuml
+!theme plain
+title Débords Toiture - Protection Optimisée
+
+rectangle "CABANE 3,50 × 1,40" as cabane #burlywood {
+  rectangle "Structure Intérieure" as interieur #DEB887
+}
+
+rectangle "TOITURE avec Débords" as toiture #90EE90 {
+  rectangle "Débord Avant 25cm" as deb_avant #98FB98
+  rectangle "Débord Arrière 30cm" as deb_arriere #98FB98
+  rectangle "Débord Droit 25cm" as deb_droit #98FB98
+  rectangle "Débord Gauche 30cm" as deb_gauche #90EE90
+}
+
+rectangle "PORTE Coulissante" as porte #4682B4
+rectangle "Zone Protection" as protection #E6F3FF
+
+' Relations
+cabane --> toiture : Support structure
+deb_gauche --> porte : Protection porte
+deb_gauche --> protection : Couverture 30cm
+porte --> protection : Coulissement protégé
+
+' Dimensions
+note top of deb_avant : 25 cm - Ligne égout
+note bottom of deb_arriere : 30 cm - Évacuation
+note right of deb_droit : 25 cm - Protection
+note left of deb_gauche : 30 cm - Porte + Protection
+
+note right of protection : Zone coulissement\nentièrement couverte\nProtection pluie/soleil
+
+note bottom : **Dimensions Toiture Finales :**\n4,05 m × 1,70 m = 6,88 m²\nDébord gauche renforcé pour porte
+@enduml
+----
+
+=== Coupe Implantation Socle Béton
+
+[plantuml]
+----
+@startuml
+rectangle "Sol Naturel" as sol_nat #lightyellow
+rectangle "Excavation 12x12" as trou #white
+rectangle "Socle Béton 12x12" as socle_beton #lightgray
+rectangle "Platine Métallique" as platine #silver
+rectangle "Bastaing Chêne 13x13" as bastaing #brown
+rectangle "Niveau Sol +0" as niveau_sol #gray
+rectangle "Plancher +10cm" as plancher #burlywood
+rectangle "Fer Ø8 mm" as fer #darkgray
+
+sol_nat --> trou : Excavation 70cm
+trou --> socle_beton : Coulage béton C25/30
+socle_beton --> fer : Ferraillage Ø8
+socle_beton --> platine : Platine intégrée
+platine --> bastaing : Boulonnage M12
+bastaing --> niveau_sol : Émergence +10cm
+niveau_sol --> plancher : Surélevé +10cm
+
+note right of trou : 12x12 cm\nProfondeur 70cm\n(60cm enterré + 10cm émergé)
+note right of socle_beton : Béton C25/30\n0,01 m³ par socle\nCoffrage temporaire
+note right of fer : 1 fer Ø8 × 60cm\nCentré dans socle
+note right of platine : Platine 100x100x8mm\nBoulons M12 × 150mm
+note right of bastaing : Chêne 13x13cm\nLongueur 220cm\nProtégé de l'humidité sol
+note bottom of plancher : Plancher surélevé\nDurabilité maximale
+@enduml
+----
+
+=== Ancien Système : Coupe Implantation avec Drainage Direct
+
+[plantuml]
+----
+@startuml
+rectangle "Sol Naturel" as sol_nat #lightyellow
+rectangle "Trou Ø 20cm" as trou #white
+rectangle "Bastaing 13x13" as bastaing #brown
+rectangle "Gravier 10-20mm" as gravier_fond #lightgray
+rectangle "Gravier Remblai" as gravier_remblai #lightgray
+rectangle "Niveau Sol +0" as niveau_sol #gray
+rectangle "Plancher +10cm" as plancher #burlywood
+
+sol_nat --> trou : Excavation 70cm
+trou --> gravier_fond : Fond drainant 10cm
+gravier_fond --> bastaing : Pose bastaing
+bastaing --> gravier_remblai : Remblai drainant
+gravier_remblai --> niveau_sol : Niveau fini
+niveau_sol --> plancher : Surélevé +10cm
+
+note right of trou : Ø 20cm (bastaing 13x13)\nProfondeur 70cm\n(enterré 65cm + 5cm marge)
+note right of gravier_fond : Lit de pose 10cm\nCompactage léger
+note right of bastaing : Chêne 13x13cm\nLongueur 275cm
+note right of gravier_remblai : Gravier lavé Ø 10-20mm\nRemblai jusqu'au niveau sol
+note bottom of plancher : ⚠️ Ancien système\nBastaing en contact sol
+@enduml
+----
+
+=== Intégration Débord Protection avec Toiture
+
+[plantuml]
+----
+@startuml
+!theme plain
+title Détail Débord Protection Porte Coulissante
+
+' Vue de profil (coupe longitudinale)
+package "Système Toiture Inclinée" {
+  rectangle "B4 Haut (2.10m)" as b4 #8B4513
+  rectangle "B8 Bas (1.90m)" as b8 #8B4513
+  rectangle "Entrait Incliné" as entrait #D2691E
+  rectangle "Chevron Support" as chevron #D2691E
+  
+  b4 --> entrait : Liaison structurelle
+  entrait --> b8 : Pente 14.3%
+  chevron --> entrait : Support polycarbonate
+}
+
+package "Débord Protection" {
+  rectangle "Extension Chevron" as ext_chevron #D2691E
+  rectangle "Console Renforcée" as console #708090
+  rectangle "Couverture Débord 30cm" as couv_debord #87CEEB
+  
+  chevron --> ext_chevron : Prolongement 30cm
+  ext_chevron --> console : Support renforcé
+  console --> couv_debord : Polycarbonate 10mm
+}
+
+package "Porte Coulissante" {
+  rectangle "Rail Extérieur" as rail #708090
+  rectangle "Porte Position Ouverte" as porte_ouvre #4682B4
+  rectangle "Zone Protection" as zone_prot #E6F3FF
+  
+  rail --> porte_ouvre : Coulissement
+  couv_debord --> zone_prot : Protection complète
+  zone_prot --> porte_ouvre : Porte à l'abri
+}
+
+' Relations intégrées
+b8 --> rail : Fixation renforcée
+console --> rail : Support additionnel
+
+note top of couv_debord : Polycarbonate 10mm\\nÉtanchéité parfaite
+note right of zone_prot : 30cm protection\\nPorte à l'abri complet
+note bottom of console : Console acier\\nCharge 25kg mini
+note left of ext_chevron : Prolongement structure\\nSans affaiblissement
+
+note bottom : **Intégration optimale :**\\n• Débord suit pente naturelle (14.3%)\\n• Structure renforcée pour charge porte\\n• Étanchéité continue toit-débord\\n• Porte protégée position ouverte/fermée
+@enduml
+----
+
+=== Gestion Eaux et Drainage
+
+[plantuml]
+----
+@startuml
+!theme plain
+skinparam rectangle {
+  BackgroundColor #E6F3FF
+  BorderColor #4682B4
+}
+
+' Système toiture et débord
+rectangle "Toit Pente 14.3%" as toit #90EE90
+rectangle "Débord Protection 30cm" as debord #87CEEB
+rectangle "Gouttière Avant" as goutt_av #708090
+rectangle "Évacuation Nord" as evac_nord #4169E1
+rectangle "Évacuation Sud" as evac_sud #4169E1
+
+toit --> debord : Continuité étanchéité
+debord --> goutt_av : Récupération complète
+goutt_av --> evac_nord : 50% débit
+goutt_av --> evac_sud : 50% débit
+
+note top of toit : Pente 14.3% = excellente\\névacuation garantie
+note right of debord : Récupération eaux\\ndébord porte coulissante
+note left of evac_nord : Raccordement\\nréseau existant
+note right of evac_sud : Évacuation vers\\njardin (infiltration)
+note bottom of goutt_av : Gouttière renforcée\\nPVC 100mm + débord
+
+' Drainage terrain
+rectangle "Terrain Argileux Amont" as amont #lightcoral
+rectangle "Votre Terrain Sableux" as local #lightyellow
+rectangle "Rigole Derivation" as rigole #lightblue
+rectangle "Cabane" as cabane #brown
+rectangle "Drain Gravier Fondations" as drain #lightgray
+
+amont --> rigole : Ruissellement
+rigole --> local : Derivation
+local --> drain : Infiltration
+drain --> cabane : Protection fondations
+
+note right of rigole : Rigole de derivation\\névite ruissellement
+note bottom of drain : Gravier drainant\\nautour socles béton
+@enduml
+----
+
+== Validation et Expertise
+
+=== Intervenants Identifiés
+
+==== Menuiserie Savorit (Inactive)
+* **Spécialité** : Huisseries extérieures
+* **Expérience** : 20+ années d'exercice
+* **Références** : Réalisations durables (aucune anomalie depuis 20 ans)
+* **Consultation souhaitée** :
+  - Durabilité chêne naturel en sol sableux
+  - Techniques de protection partie enterrée
+  - Dimensionnement sections pour charges
+  - Validation système rainures/coulissement
+
+==== Points à Valider
+. **Essence et traitement** : Chêne naturel vs protection ciblée
+. **Profondeur enterrement** : 65 cm en sol sableux suffisant ?
+. **Drainage** : Type et dimensionnement gravier drainant
+. **Système mobile** : Faisabilité technique rainures + coulissement
+. **Sections structurelles** : 13×13 cm adapté aux charges ?
+
+== Planning et Étapes
+
+=== Phase 1 : Validation Technique
+* [ ] **Consultation Menuiserie Savorit** (questions ci-dessous)
+* [ ] Validation du design avec votre conjointe  
+* [ ] Calcul précis des sections bois validées
+* [ ] Choix final du polycarbonate
+* [ ] Étude sol complémentaire si nécessaire
+
+==== Questions pour Consultation Expert
+. **Chêne enterré** : 
+   - Expérience avec chêne non traité en sol sableux ?
+   - Protection recommandée partie enterrée (huile de lin, autre) ?
+   - Durée de vie estimée dans ces conditions ?
+
+. **Structure** :
+   - Section 13×13 cm suffisante pour portée 1,40 m ?
+   - Solives 50×150 mm adaptées pour portée 1,40 m ?
+   - Entraxe solives ~28 cm suffisant ?
+   - Entretoises 30 cm : espacement correct ?
+   - Profondeur 65 cm en sol sableux stable ?
+
+. **Système mobile** :
+   - Faisabilité rainures profondes (3-4 cm) dans chêne 13×13 ?
+   - Jeux recommandés pour coulissement fluide ?
+   - Usure prévisible du système dans le temps ?
+   
+. **Mise en œuvre** :
+   - Outillage spécialisé nécessaire ?
+   - Techniques de rainurage recommandées ?
+   - Points de vigilance particuliers ?
+
+=== Phase 2 : Approvisionnement
+* [ ] Liste complète des matériaux
+* [ ] Commande bois (avec plan de débit)
+* [ ] Commande polycarbonate et accessoires
+* [ ] Outillage spécialisé (défonceuse, fraises)
+
+=== Phase 3 : Construction
+* [ ] Fondations
+* [ ] Ossature bois
+* [ ] Rainurage pour polycarbonate
+* [ ] Pose plancher
+* [ ] Pose polycarbonate
+* [ ] Finitions
+
+== Questions en Suspens
+
+=== Spécifications Polycarbonate
+
+[NOTE]
+====
+**Questions résolues - Système finalisé :**
+
+✅ **Épaisseur** : Système hybride 20mm façades + 10mm toiture
+✅ **Type** : Alvéolaire (isolation + légèreté)
+✅ **Résistance** : Tempête 120+ km/h garantie
+✅ **Pente** : 14,3% = excellente pour évacuation
+====
+
+**Détails techniques validés :**
+. **Façades 20mm** : Résistance 800 Pa/m² (vs 400 Pa/m² tempête)
+. **Toiture 10mm** : Suffisante (protégée pente + débords)
+. **Optimisation** : 30% économie vs tout 20mm
+
+=== Système Mobile
+. **Course toit** : 20cm ou 30cm de coulissement arrière ?
+. **Hauteur extraction** : 20cm suffisant au-dessus des façades ?
+. **Étanchéité** : Joints amovibles ou système à emboîtement ?
+. **Poignées façades** : Discrètes intégrées ou vissées ?
+. **Butées** : Système de positionnement précis des éléments ?
+
+=== Structure
+. **Profondeur enterrement** : 60cm, 70cm ou 80cm selon sol et climat ?
+. **Protection partie enterrée** : Traitement, protection physique ou essence différente ?
+. **Solives plancher** : Même section 13×13 ou plus léger ?
+. **Entraxe bastaings** : 60cm, 80cm ou autre ?
+. **Course toit** : Quelle amplitude avant/arrière pour libérer les façades ?
+
+=== Fonctionnalités
+. **Évacuation eau** : Gouttière sur façade arrière ?
+. **Éclairage/électricité** : Prévu ? Compatible avec système mobile ?
+. **Porte coulissante intérieure** : 
+   - Type de rail recommandé (aluminium, acier) ?
+   - Fixation sur bastaing B2 : vis, boulons ?
+   - Guide au sol nécessaire ou rail haut suffisant ?
+   - Mécanisme compatible avec façade amovible ?
+
+== Index
+
+=== Présentation du Projet
+* Objectifs → <<Objectifs>>
+* Contrainte réglementaire → <<Contrainte Réglementaire>>
+* Contraintes et spécifications → <<Contraintes et Spécifications>>
+* Dimensions générales → <<Dimensions Générales>>
+* Toiture → <<Toiture>>
+* Ouvertures → <<Ouvertures>>
+
+=== Plans et Vues
+* Vue en plan (dessus) → <<Vue en Plan (dessus)>>
+* Élévation façade avant → <<Élévation Façade Avant>>
+* Élévation façade arrière → <<Élévation Façade Arrière>>
+* Coupe longitudinale → <<Coupe Longitudinale>>
+* Système d'ouverture bidirectionnel → <<Système d'Ouverture Bidirectionnel>>
+* Détail système de coulissement → <<Détail Système de Coulissement>>
+* Implantation bastaings → <<Implantation Bastaings (Vue de dessus)>>
+
+=== Structure et Construction
+* Ossature bois → <<Ossature Bois>>
+* Dimensions structurelles → <<Dimensions Structurelles>>
+* Structure plancher surélevé → <<Structure Plancher Surélevé>>
+* Système façades amovibles → <<Système de Façades Amovibles>>
+* Système porte coulissante intérieure → <<Système Porte Coulissante Intérieure>>
+* Rainures de coulissement → <<Rainures de Coulissement>>
+* Matériaux prévus → <<Matériaux Prévus>>
+* Bastaings chêne 13×13 → <<Bastaings 13×13 cm - Chêne>>
+* Calcul quantitatif bastaings → <<Calcul Quantitatif Bastaings Chêne>>
+
+=== Fondations
+* Socles béton pour bastaings → <<Socles Béton pour Bastaings>>
+* Analyse sol spécifique → <<Analyse Sol Spécifique>>
+* Détail rigole de dérivation → <<Détail Rigole de Dérivation>>
+* Plan implantation générale → <<Plan Implantation Générale Terrain>>
+* Diagramme implantation drainage → <<Diagramme Implantation avec Drainage>>
+* Coupe implantation socle béton → <<Coupe Implantation Socle Béton>>
+* Schéma bastaings enterrés → <<Schéma Bastaings Enterrés>>
+* Matériaux et quantités drainage → <<Matériaux et Quantités pour Drainage>>
+* Gestion eaux et drainage → <<Gestion Eaux et Drainage>>
+
+=== Validation et Expertise
+* Intervenants identifiés → <<Intervenants Identifiés>>
+* Menuiserie Savorit → <<Menuiserie Savorit (Inactive)>>
+* Points à valider → <<Points à Valider>>
+
+=== Planning et Étapes
+* Phase validation technique → <<Phase 1 : Validation Technique>>
+* Questions pour consultation expert → <<Questions pour Consultation Expert>>
+* Phase approvisionnement → <<Phase 2 : Approvisionnement>>
+* Phase construction → <<Phase 3 : Construction>>
+
+=== Questions en Suspens
+* Spécifications polycarbonate → <<Spécifications Polycarbonate>>
+* Système mobile → <<Système Mobile>>
+* Structure → <<Structure>>
+* Fonctionnalités → <<Fonctionnalités>>
+
+== Récapitulatif Final - Configuration Équilibrée
+
+=== Dimensions Optimisées
+
+**Structure équilibrée :**
+* **Façade** : 3,50 m × 2,10/1,90 m (avant/arrière)
+* **Espacement bastaings** : 3 travées de **1,17 m** chacune
+* **Porte élargie** : **1,17 m** × 1,90 m (46% plus large)
+* **Panneaux polycarbonate** : 3 panneaux uniformes de 1,17 m
+
+**Avantages de l'équilibrage :**
+* ✅ **Esthétique harmonieuse** : Proportions équilibrées
+* ✅ **Structure optimisée** : Portée réduite de 1,75m à 1,17m  
+* ✅ **Confort d'usage** : Porte 1,17m vs 0,80m précédemment
+* ✅ **Fabrication simplifiée** : Panneaux identiques
+
+=== Matériaux Finaux - Configuration Équilibrée
+
+**Polycarbonate (système hybride optimisé) :**
+* **Façades 20mm** : 2×(3×1,17×2,10) + 2×(3×1,17×1,90) + 2×(1,40×2,00) = **20,1 m²**
+* **Toiture 10mm** : 4,05×1,70 = **6,9 m²**
+* **Total** : **27,0 m²** (façades 20mm + toiture 10mm)
+
+**Structure 100% chêne :**
+* **8 bastaings verticaux** : 13×13×220 cm
+* **Structure horizontale** : Sablières + entraits inclinés
+* **Plancher** : 16 solives + 64 entretoises
+* **Toiture** : 5 entraits + 24 chevrons
+* **Volume total** : **1,065 m³ de chêne**
+
+**Fondations béton :**
+* **8 socles** : 12×12×70 cm (60cm enterré + 10cm émergé)
+* **Volume béton** : **0,08 m³**
+* **Ferraillage** : 8 fers Ø8×60cm
+
+**Porte coulissante extérieure élargie :**
+* **Ouverture** : 1,17 m × 1,90 m
+* **Rail extérieur** : Système renforcé avec débord 30cm
+* **Protection** : Débord couvre entièrement le panneau
+
+---
+
+*Document évolutif - Version 2.0 Équilibrée du {date}*

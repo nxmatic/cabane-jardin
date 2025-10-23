@@ -1,0 +1,26 @@
+[manifest]
+version = 1
+
+[install]
+# PlantUML pour générer les diagrammes
+plantuml.pkg-path = "plantuml"
+
+# Java nécessaire pour PlantUML
+openjdk11.pkg-path = "openjdk11"
+
+# Graphviz pour les diagrammes plus complexes (optionnel)
+graphviz.pkg-path = "graphviz"
+
+[profile]
+common.packages = ["plantuml", "openjdk11", "graphviz"]
+
+[vars]
+# Configuration PlantUML
+PLANTUML_LIMIT_SIZE = "8192"
+JAVA_OPTS = "-Djava.awt.headless=true"
+
+[hook]
+on-activate = '''
+echo "🌱 Environnement Cabane activé avec PlantUML"
+echo "📐 PlantUML disponible : $(which plantuml)"
+'''

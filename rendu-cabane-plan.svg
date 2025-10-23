@@ -1,0 +1,177 @@
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <!-- Titre -->
+  <text x="400" y="30" text-anchor="middle" font-family="Arial" font-size="20" font-weight="bold">Cabane de Jardin - Vue en Plan (1:50)</text>
+  
+  <!-- Grille de construction (optionnelle) -->
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#f0f0f0" stroke-width="0.5"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="url(#grid)" opacity="0.3"/>
+  
+  <!-- Structure principale de la cabane -->
+  <!-- Échelle: 1cm = 1 pixel, cabane 350x140cm -->
+  <g transform="translate(150, 100)">
+    
+    <!-- Plancher (fond) -->
+    <rect x="0" y="0" width="350" height="140" fill="#DEB887" stroke="#8B7355" stroke-width="2" opacity="0.8"/>
+    <text x="175" y="75" text-anchor="middle" font-family="Arial" font-size="12" fill="#654321">PLANCHER</text>
+    <text x="175" y="88" text-anchor="middle" font-family="Arial" font-size="10" fill="#654321">Surélevé +10cm</text>
+    
+    <!-- Bastaings verticaux (poteaux) -->
+    <!-- B1: Angle gauche avant (0,0) -->
+    <rect x="-6.5" y="-6.5" width="13" height="13" fill="#8B4513" stroke="#654321" stroke-width="1"/>
+    <text x="0" y="-12" text-anchor="middle" font-family="Arial" font-size="10" font-weight="bold">B1</text>
+    
+    <!-- B2: Encadrement porte droite (80,0) -->
+    <rect x="73.5" y="-6.5" width="13" height="13" fill="#8B4513" stroke="#654321" stroke-width="1"/>
+    <text x="80" y="-12" text-anchor="middle" font-family="Arial" font-size="10" font-weight="bold">B2</text>
+    
+    <!-- B3: Central avant (175,0) -->
+    <rect x="168.5" y="-6.5" width="13" height="13" fill="#8B4513" stroke="#654321" stroke-width="1"/>
+    <text x="175" y="-12" text-anchor="middle" font-family="Arial" font-size="10" font-weight="bold">B3</text>
+    
+    <!-- B4: Angle droit avant (350,0) -->
+    <rect x="343.5" y="-6.5" width="13" height="13" fill="#8B4513" stroke="#654321" stroke-width="1"/>
+    <text x="350" y="-12" text-anchor="middle" font-family="Arial" font-size="10" font-weight="bold">B4</text>
+    
+    <!-- B5: Angle gauche arrière (0,140) -->
+    <rect x="-6.5" y="133.5" width="13" height="13" fill="#8B4513" stroke="#654321" stroke-width="1"/>
+    <text x="0" y="158" text-anchor="middle" font-family="Arial" font-size="10" font-weight="bold">B5</text>
+    
+    <!-- B6: Face B2 arrière (80,140) -->
+    <rect x="73.5" y="133.5" width="13" height="13" fill="#8B4513" stroke="#654321" stroke-width="1"/>
+    <text x="80" y="158" text-anchor="middle" font-family="Arial" font-size="10" font-weight="bold">B6</text>
+    
+    <!-- B7: Central arrière (175,140) -->
+    <rect x="168.5" y="133.5" width="13" height="13" fill="#8B4513" stroke="#654321" stroke-width="1"/>
+    <text x="175" y="158" text-anchor="middle" font-family="Arial" font-size="10" font-weight="bold">B7</text>
+    
+    <!-- B8: Angle droit arrière (350,140) -->
+    <rect x="343.5" y="133.5" width="13" height="13" fill="#8B4513" stroke="#654321" stroke-width="1"/>
+    <text x="350" y="158" text-anchor="middle" font-family="Arial" font-size="10" font-weight="bold">B8</text>
+    
+    <!-- Sablières (contour) -->
+    <rect x="0" y="0" width="350" height="140" fill="none" stroke="#8B4513" stroke-width="4"/>
+    
+    <!-- Porte coulissante (entre B1 et B2) -->
+    <rect x="10" y="-2" width="80" height="6" fill="#ADD8E6" stroke="#4682B4" stroke-width="2"/>
+    <text x="50" y="15" text-anchor="middle" font-family="Arial" font-size="10" font-weight="bold">PORTE 80cm</text>
+    <text x="50" y="26" text-anchor="middle" font-family="Arial" font-size="8">Coulissante Intérieure</text>
+    
+    <!-- Flèche coulissement porte vers intérieur -->
+    <path d="M 15 10 L 85 40" stroke="#4682B4" stroke-width="2" marker-end="url(#arrowblue)"/>
+    <text x="50" y="30" text-anchor="middle" font-family="Arial" font-size="8" fill="#4682B4">Coulissement INTÉRIEUR →</text>
+    
+    <!-- Façades amovibles (représentées par des lignes pointillées) -->
+    <!-- Façade avant -->
+    <line x1="0" y1="0" x2="175" y2="0" stroke="#FF6B6B" stroke-width="3" stroke-dasharray="10,5"/>
+    <line x1="175" y1="0" x2="350" y2="0" stroke="#FF6B6B" stroke-width="3" stroke-dasharray="10,5"/>
+    
+    <!-- Façade arrière -->
+    <line x1="0" y1="140" x2="175" y2="140" stroke="#FF6B6B" stroke-width="3" stroke-dasharray="10,5"/>
+    <line x1="175" y1="140" x2="350" y2="140" stroke="#FF6B6B" stroke-width="3" stroke-dasharray="10,5"/>
+    
+    <!-- Façades latérales -->
+    <line x1="0" y1="0" x2="0" y2="140" stroke="#FF6B6B" stroke-width="3" stroke-dasharray="10,5"/>
+    <line x1="350" y1="0" x2="350" y2="140" stroke="#FF6B6B" stroke-width="3" stroke-dasharray="10,5"/>
+    
+    <!-- Toiture (mono-pente) représentée par des lignes de niveau -->
+    <line x1="20" y1="20" x2="330" y2="20" stroke="#90EE90" stroke-width="1" stroke-dasharray="5,2" opacity="0.7"/>
+    <line x1="20" y1="40" x2="330" y2="35" stroke="#90EE90" stroke-width="1" stroke-dasharray="5,2" opacity="0.7"/>
+    <line x1="20" y1="60" x2="330" y2="50" stroke="#90EE90" stroke-width="1" stroke-dasharray="5,2" opacity="0.7"/>
+    <line x1="20" y1="80" x2="330" y2="65" stroke="#90EE90" stroke-width="1" stroke-dasharray="5,2" opacity="0.7"/>
+    <line x1="20" y1="100" x2="330" y2="80" stroke="#90EE90" stroke-width="1" stroke-dasharray="5,2" opacity="0.7"/>
+    <line x1="20" y1="120" x2="330" y2="95" stroke="#90EE90" stroke-width="1" stroke-dasharray="5,2" opacity="0.7"/>
+    
+    <text x="175" y="110" text-anchor="middle" font-family="Arial" font-size="10" fill="#228B22">TOITURE MONO-PENTE</text>
+    <text x="175" y="122" text-anchor="middle" font-family="Arial" font-size="8" fill="#228B22">Polycarbonate mobile</text>
+  </g>
+  
+  <!-- Dimensions -->
+  <!-- Largeur totale -->
+  <line x1="150" y1="260" x2="500" y2="260" stroke="#000" stroke-width="1"/>
+  <line x1="150" y1="255" x2="150" y2="265" stroke="#000" stroke-width="1"/>
+  <line x1="500" y1="255" x2="500" y2="265" stroke="#000" stroke-width="1"/>
+  <text x="325" y="275" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold">3,50 m</text>
+  
+  <!-- Profondeur -->
+  <line x1="520" y1="100" x2="520" y2="240" stroke="#000" stroke-width="1"/>
+  <line x1="515" y1="100" x2="525" y2="100" stroke="#000" stroke-width="1"/>
+  <line x1="515" y1="240" x2="525" y2="240" stroke="#000" stroke-width="1"/>
+  <text x="530" y="170" font-family="Arial" font-size="12" font-weight="bold">1,40 m</text>
+  
+  <!-- Entraxe bastaings -->
+  <line x1="150" y1="290" x2="325" y2="290" stroke="#666" stroke-width="1" stroke-dasharray="3,2"/>
+  <line x1="325" y1="290" x2="500" y2="290" stroke="#666" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="237" y="305" text-anchor="middle" font-family="Arial" font-size="10" fill="#666">1,75 m</text>
+  <text x="412" y="305" text-anchor="middle" font-family="Arial" font-size="10" fill="#666">1,75 m</text>
+  
+  <!-- Légende -->
+  <g transform="translate(550, 350)">
+    <rect x="0" y="0" width="240" height="220" fill="#f9f9f9" stroke="#ccc" stroke-width="1"/>
+    <text x="120" y="20" text-anchor="middle" font-family="Arial" font-size="14" font-weight="bold">LÉGENDE</text>
+    
+    <rect x="10" y="35" width="13" height="13" fill="#8B4513" stroke="#654321" stroke-width="1"/>
+    <text x="30" y="46" font-family="Arial" font-size="10">Bastaings chêne 13×13 cm</text>
+    
+    <rect x="10" y="55" width="20" height="4" fill="#DEB887" stroke="#8B7355" stroke-width="1"/>
+    <text x="35" y="62" font-family="Arial" font-size="10">Plancher surélevé +10cm</text>
+    
+    <line x1="10" y1="75" x2="30" y2="75" stroke="#FF6B6B" stroke-width="3" stroke-dasharray="5,2"/>
+    <text x="35" y="79" font-family="Arial" font-size="10">Façades polycarbonate amovibles</text>
+    
+    <rect x="10" y="85" width="20" height="4" fill="#ADD8E6" stroke="#4682B4" stroke-width="1"/>
+    <text x="35" y="92" font-family="Arial" font-size="10">Porte coulissante 80cm</text>
+    
+    <line x1="10" y1="105" x2="30" y2="105" stroke="#90EE90" stroke-width="1" stroke-dasharray="3,1"/>
+    <text x="35" y="109" font-family="Arial" font-size="10">Toiture mono-pente mobile</text>
+    
+    <text x="10" y="130" font-family="Arial" font-size="10" font-weight="bold">CARACTÉRISTIQUES:</text>
+    <text x="10" y="145" font-family="Arial" font-size="9">• 8 bastaings enterrés 65cm</text>
+    <text x="10" y="158" font-family="Arial" font-size="9">• Portée max: 1,75m</text>
+    <text x="10" y="171" font-family="Arial" font-size="9">• Façades coulissantes verticalement</text>
+    <text x="10" y="184" font-family="Arial" font-size="9">• Toit mobile avant/arrière</text>
+    <text x="10" y="197" font-family="Arial" font-size="9">• Sol sableux + drainage</text>
+    <text x="10" y="210" font-family="Arial" font-size="9">• Matériaux: chêne + polycarbonate</text>
+  </g>
+  
+  <!-- Contrainte surface -->
+  <g transform="translate(50, 450)">
+    <rect x="-5" y="-5" width="200" height="50" fill="#fff3cd" stroke="#ffc107" stroke-width="2"/>
+    <text x="5" y="12" font-family="Arial" font-size="11" font-weight="bold" fill="#856404">⚠️ CONTRAINTE RÉGLEMENTAIRE</text>
+    <text x="5" y="27" font-family="Arial" font-size="10" fill="#856404">Surface max: 5,00 m²</text>
+    <text x="5" y="40" font-family="Arial" font-size="10" fill="#28a745">✅ Actuelle: 4,90 m² (conforme)</text>
+  </g>
+  
+  <!-- Orientation -->
+  <g transform="translate(50, 350)">
+    <text x="0" y="0" font-family="Arial" font-size="12" font-weight="bold">ORIENTATION:</text>
+    <text x="0" y="15" font-family="Arial" font-size="10">Vue depuis la maison</text>
+    <text x="0" y="28" font-family="Arial" font-size="10">Façade avant: y=0</text>
+    <text x="0" y="41" font-family="Arial" font-size="10">Côté gauche: x=0</text>
+    
+    <!-- Flèche Nord -->
+    <g transform="translate(0, 60)">
+      <path d="M 0 20 L 10 0 L 20 20 L 10 15 Z" fill="#333"/>
+      <text x="10" y="35" text-anchor="middle" font-family="Arial" font-size="10">N</text>
+      <text x="10" y="47" text-anchor="middle" font-family="Arial" font-size="8">(vers maison)</text>
+    </g>
+  </g>
+  
+  <!-- Flèches pour les dimensions -->
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#000"/>
+    </marker>
+    <marker id="arrowblue" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L7,3 z" fill="#4682B4"/>
+    </marker>
+  </defs>
+  
+  <!-- Note de version -->
+  <text x="20" y="580" font-family="Arial" font-size="8" fill="#666">Cabane de Jardin - Plan détaillé - Version 1.0 - Octobre 2025</text>
+  
+</svg>

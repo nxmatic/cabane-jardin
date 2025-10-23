@@ -1,0 +1,28 @@
+@startuml
+!theme plain
+scale 1:200
+
+' Terrain en pente
+polygon "Terrain Argileux Amont" as amont #lightcoral {
+  (0,100) -- (200,100) -- (200,80) -- (0,80) -- cycle
+}
+
+polygon "Votre Terrain Sableux" as local #lightyellow {
+  (200,80) -- (400,80) -- (400,60) -- (200,60) -- cycle
+}
+
+' Structures
+rectangle "Rigole Dérivation" as rigole #lightblue
+rectangle "Cabane" as cabane #brown
+rectangle "Drain Gravier" as drain #lightgray
+
+' Flux d'eau
+amont -down-> rigole : Ruissellement\nargile → sable
+rigole -right-> : Évacuation\ncontournement
+local -down-> drain : Infiltration\nnaturelle sable
+
+note right of rigole : Rigole de dérivation\npour éviter ruissellement\nvers fondations
+
+note right of drain : Gravier drainant\nautour bastaings\n(évite stagnation)
+
+@enduml

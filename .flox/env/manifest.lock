@@ -1,0 +1,259 @@
+{
+  "lockfile-version": 1,
+  "manifest": {
+    "version": 1,
+    "install": {
+      "graphviz-nox": {
+        "pkg-path": "graphviz-nox"
+      },
+      "plantuml": {
+        "pkg-path": "plantuml"
+      }
+    },
+    "hook": {},
+    "profile": {},
+    "options": {}
+  },
+  "packages": [
+    {
+      "attr_path": "graphviz-nox",
+      "broken": false,
+      "derivation": "/nix/store/xsqyzg0fdm9804w137lq6a753faqkgsx-graphviz-12.2.1.drv",
+      "description": "Graph visualization tools",
+      "install_id": "graphviz-nox",
+      "license": "EPL-1.0",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=7df7ff7d8e00218376575f0acdcc5d66741351ee",
+      "name": "graphviz-12.2.1",
+      "pname": "graphviz-nox",
+      "rev": "7df7ff7d8e00218376575f0acdcc5d66741351ee",
+      "rev_count": 870157,
+      "rev_date": "2025-10-02T04:57:58Z",
+      "scrape_date": "2025-10-03T04:40:09.757921Z",
+      "stabilities": [
+        "staging",
+        "unstable"
+      ],
+      "unfree": false,
+      "version": "12.2.1",
+      "outputs_to_install": [
+        "out"
+      ],
+      "outputs": {
+        "out": "/nix/store/n5g9pc4jdgz4xrqm26n3ybc7cjr5rwh2-graphviz-12.2.1"
+      },
+      "system": "aarch64-darwin",
+      "group": "toplevel",
+      "priority": 5
+    },
+    {
+      "attr_path": "graphviz-nox",
+      "broken": false,
+      "derivation": "/nix/store/h563avsd2rfcd36l8fbbnzyh3ska8ryj-graphviz-12.2.1.drv",
+      "description": "Graph visualization tools",
+      "install_id": "graphviz-nox",
+      "license": "EPL-1.0",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=7df7ff7d8e00218376575f0acdcc5d66741351ee",
+      "name": "graphviz-12.2.1",
+      "pname": "graphviz-nox",
+      "rev": "7df7ff7d8e00218376575f0acdcc5d66741351ee",
+      "rev_count": 870157,
+      "rev_date": "2025-10-02T04:57:58Z",
+      "scrape_date": "2025-10-03T04:56:40.219380Z",
+      "stabilities": [
+        "staging",
+        "unstable"
+      ],
+      "unfree": false,
+      "version": "12.2.1",
+      "outputs_to_install": [
+        "out"
+      ],
+      "outputs": {
+        "out": "/nix/store/fc047gqbnfcsgkgm6kpaky2vp7xpbzmq-graphviz-12.2.1"
+      },
+      "system": "aarch64-linux",
+      "group": "toplevel",
+      "priority": 5
+    },
+    {
+      "attr_path": "graphviz-nox",
+      "broken": false,
+      "derivation": "/nix/store/i8naycnxdd9ilqj0klvvr3yksszrldf2-graphviz-12.2.1.drv",
+      "description": "Graph visualization tools",
+      "install_id": "graphviz-nox",
+      "license": "EPL-1.0",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=7df7ff7d8e00218376575f0acdcc5d66741351ee",
+      "name": "graphviz-12.2.1",
+      "pname": "graphviz-nox",
+      "rev": "7df7ff7d8e00218376575f0acdcc5d66741351ee",
+      "rev_count": 870157,
+      "rev_date": "2025-10-02T04:57:58Z",
+      "scrape_date": "2025-10-03T05:12:16.447874Z",
+      "stabilities": [
+        "staging",
+        "unstable"
+      ],
+      "unfree": false,
+      "version": "12.2.1",
+      "outputs_to_install": [
+        "out"
+      ],
+      "outputs": {
+        "out": "/nix/store/vl21ifx8ngmrajb4w1rckc8q9xw6290l-graphviz-12.2.1"
+      },
+      "system": "x86_64-darwin",
+      "group": "toplevel",
+      "priority": 5
+    },
+    {
+      "attr_path": "graphviz-nox",
+      "broken": false,
+      "derivation": "/nix/store/kiacar9v8gvw36637i81947cischdy9f-graphviz-12.2.1.drv",
+      "description": "Graph visualization tools",
+      "install_id": "graphviz-nox",
+      "license": "EPL-1.0",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=7df7ff7d8e00218376575f0acdcc5d66741351ee",
+      "name": "graphviz-12.2.1",
+      "pname": "graphviz-nox",
+      "rev": "7df7ff7d8e00218376575f0acdcc5d66741351ee",
+      "rev_count": 870157,
+      "rev_date": "2025-10-02T04:57:58Z",
+      "scrape_date": "2025-10-03T05:27:33.893171Z",
+      "stabilities": [
+        "staging",
+        "unstable"
+      ],
+      "unfree": false,
+      "version": "12.2.1",
+      "outputs_to_install": [
+        "out"
+      ],
+      "outputs": {
+        "out": "/nix/store/6bkhga91gqnslk7f5d7pc20hnaqbn0zz-graphviz-12.2.1"
+      },
+      "system": "x86_64-linux",
+      "group": "toplevel",
+      "priority": 5
+    },
+    {
+      "attr_path": "plantuml",
+      "broken": false,
+      "derivation": "/nix/store/s2czpjz277gi7m40yr02f5yn7ibm6x5y-plantuml-1.2025.7.drv",
+      "description": "Draw UML diagrams using a simple and human readable text description",
+      "install_id": "plantuml",
+      "license": "GPL-3.0-or-later",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=7df7ff7d8e00218376575f0acdcc5d66741351ee",
+      "name": "plantuml-1.2025.7",
+      "pname": "plantuml",
+      "rev": "7df7ff7d8e00218376575f0acdcc5d66741351ee",
+      "rev_count": 870157,
+      "rev_date": "2025-10-02T04:57:58Z",
+      "scrape_date": "2025-10-03T04:40:46.817097Z",
+      "stabilities": [
+        "staging",
+        "unstable"
+      ],
+      "unfree": false,
+      "version": "1.2025.7",
+      "outputs_to_install": [
+        "out"
+      ],
+      "outputs": {
+        "out": "/nix/store/m2l0al42ncc0lb2wz19zgcnbgbcv52zb-plantuml-1.2025.7"
+      },
+      "system": "aarch64-darwin",
+      "group": "toplevel",
+      "priority": 5
+    },
+    {
+      "attr_path": "plantuml",
+      "broken": false,
+      "derivation": "/nix/store/w7xzfd4r2kbsbjl9pbagn9m96n8d01k8-plantuml-1.2025.7.drv",
+      "description": "Draw UML diagrams using a simple and human readable text description",
+      "install_id": "plantuml",
+      "license": "GPL-3.0-or-later",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=7df7ff7d8e00218376575f0acdcc5d66741351ee",
+      "name": "plantuml-1.2025.7",
+      "pname": "plantuml",
+      "rev": "7df7ff7d8e00218376575f0acdcc5d66741351ee",
+      "rev_count": 870157,
+      "rev_date": "2025-10-02T04:57:58Z",
+      "scrape_date": "2025-10-03T04:57:36.828997Z",
+      "stabilities": [
+        "staging",
+        "unstable"
+      ],
+      "unfree": false,
+      "version": "1.2025.7",
+      "outputs_to_install": [
+        "out"
+      ],
+      "outputs": {
+        "out": "/nix/store/y2azbzdl7agm4i7j2d247kjg0hs4ryvb-plantuml-1.2025.7"
+      },
+      "system": "aarch64-linux",
+      "group": "toplevel",
+      "priority": 5
+    },
+    {
+      "attr_path": "plantuml",
+      "broken": false,
+      "derivation": "/nix/store/3zrpm79iimjwyvwbp36503ylbp9x9k1c-plantuml-1.2025.7.drv",
+      "description": "Draw UML diagrams using a simple and human readable text description",
+      "install_id": "plantuml",
+      "license": "GPL-3.0-or-later",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=7df7ff7d8e00218376575f0acdcc5d66741351ee",
+      "name": "plantuml-1.2025.7",
+      "pname": "plantuml",
+      "rev": "7df7ff7d8e00218376575f0acdcc5d66741351ee",
+      "rev_count": 870157,
+      "rev_date": "2025-10-02T04:57:58Z",
+      "scrape_date": "2025-10-03T05:12:51.344350Z",
+      "stabilities": [
+        "staging",
+        "unstable"
+      ],
+      "unfree": false,
+      "version": "1.2025.7",
+      "outputs_to_install": [
+        "out"
+      ],
+      "outputs": {
+        "out": "/nix/store/zlvppcldzr8a0lhxj72pczzsahbvvilm-plantuml-1.2025.7"
+      },
+      "system": "x86_64-darwin",
+      "group": "toplevel",
+      "priority": 5
+    },
+    {
+      "attr_path": "plantuml",
+      "broken": false,
+      "derivation": "/nix/store/mfwmczhyp6ag59hxpi3pzlpwh876f62r-plantuml-1.2025.7.drv",
+      "description": "Draw UML diagrams using a simple and human readable text description",
+      "install_id": "plantuml",
+      "license": "GPL-3.0-or-later",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=7df7ff7d8e00218376575f0acdcc5d66741351ee",
+      "name": "plantuml-1.2025.7",
+      "pname": "plantuml",
+      "rev": "7df7ff7d8e00218376575f0acdcc5d66741351ee",
+      "rev_count": 870157,
+      "rev_date": "2025-10-02T04:57:58Z",
+      "scrape_date": "2025-10-03T05:28:34.005098Z",
+      "stabilities": [
+        "staging",
+        "unstable"
+      ],
+      "unfree": false,
+      "version": "1.2025.7",
+      "outputs_to_install": [
+        "out"
+      ],
+      "outputs": {
+        "out": "/nix/store/nxjzfnnnjhy3xj2wqhb07lmjqp7ygxj5-plantuml-1.2025.7"
+      },
+      "system": "x86_64-linux",
+      "group": "toplevel",
+      "priority": 5
+    }
+  ]
+}

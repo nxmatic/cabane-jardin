@@ -1,0 +1,20 @@
+@startuml
+!theme plain
+scale 1:10
+
+rectangle "Bastaing 13×13 cm" as bastaing #brown {
+    rectangle "Rainure Profonde" as rainure #white
+}
+
+rectangle "Façade Polycarbonate" as facade #lightyellow
+rectangle "Guide Supérieur" as guide #lightgray
+
+note top of bastaing : 130 mm
+note right of bastaing : 130 mm
+note right of rainure : Rainure profonde :\n- Hauteur façade + 20cm\n- Jeu coulissement : +10mm prof.\n- Jeu latéral : +3mm larg.
+
+facade -up-> guide : Coulissement vertical\npour extraction
+
+note bottom of facade : Façade amovible\nManutention par poignées
+
+@enduml

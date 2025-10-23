@@ -1,0 +1,20 @@
+@startuml
+!theme plain
+scale 1:50
+
+' Profil avec mono-pente
+polygon "Toit mono-pente" as toit #lightgreen {
+  (0,210) -- (140,210) -- (140,190) -- (0,190) -- cycle
+}
+
+rectangle "Structure bois" as structure #brown
+rectangle "Plancher +10cm" as plancher #lightgray
+
+structure -[hidden]-> toit
+plancher -[hidden]-> structure
+
+note right of toit : Polycarbonate\nPente 14,3%
+note right of structure : Bastaings 13×13\nRainures pour polycarbonate
+note bottom : Profondeur 1,40 m
+
+@enduml

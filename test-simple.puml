@@ -1,0 +1,9 @@
+@startuml
+rectangle "Cabane 350x140" as cabane {
+  rectangle "Porte 80x190" as porte #lightblue
+}
+
+note right of porte : Porte coulissante
+note top of cabane : 3,50 m  
+note right of cabane : 1,40 m
+@enduml

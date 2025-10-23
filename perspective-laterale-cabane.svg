@@ -1,0 +1,197 @@
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600">
+  <!-- Titre -->
+  <text x="500" y="30" text-anchor="middle" font-family="Arial" font-size="18" font-weight="bold">Cabane de Jardin - Vue Latérale Droite depuis la Maison</text>
+  
+  <!-- Fond ciel -->
+  <rect x="0" y="40" width="1000" height="200" fill="url(#skyGradient)" opacity="0.3"/>
+  
+  <!-- Sol jardin -->
+  <rect x="0" y="400" width="1000" height="200" fill="url(#groundGradient)" opacity="0.6"/>
+  
+  <!-- Ligne d'horizon -->
+  <line x1="0" y1="350" x2="1000" y2="350" stroke="#228B22" stroke-width="2" opacity="0.5"/>
+  
+  <!-- Cabane vue latérale droite -->
+  <g transform="translate(300, 200)">
+    
+    <!-- Socles béton (fondations) -->
+    <!-- Socle avant (B4) -->
+    <rect x="50" y="140" width="12" height="15" fill="#808080" stroke="#666" stroke-width="1"/>
+    <text x="56" y="170" text-anchor="middle" font-family="Arial" font-size="8" fill="#666">B4</text>
+    
+    <!-- Socle arrière (B8) -->
+    <rect x="320" y="140" width="12" height="15" fill="#808080" stroke="#666" stroke-width="1"/>
+    <text x="326" y="170" text-anchor="middle" font-family="Arial" font-size="8" fill="#666">B8</text>
+    
+    <!-- Ligne sol de référence -->
+    <line x1="0" y1="155" x2="400" y2="155" stroke="#8B4513" stroke-width="1" stroke-dasharray="3,3"/>
+    <text x="200" y="175" text-anchor="middle" font-family="Arial" font-size="9" fill="#666">Niveau sol naturel</text>
+    
+    <!-- Bastaings verticaux -->
+    <!-- Bastaing avant B4 -->
+    <rect x="53" y="25" width="6" height="130" fill="#8B4513" stroke="#654321" stroke-width="1"/>
+    <text x="56" y="20" text-anchor="middle" font-family="Arial" font-size="10" font-weight="bold">B4</text>
+    <text x="40" y="90" font-family="Arial" font-size="8" fill="#8B4513" transform="rotate(-90 40 90)">2,20m</text>
+    
+    <!-- Bastaing arrière B8 -->
+    <rect x="323" y="45" width="6" height="110" fill="#8B4513" stroke="#654321" stroke-width="1"/>
+    <text x="326" y="40" text-anchor="middle" font-family="Arial" font-size="10" font-weight="bold">B8</text>
+    <text x="340" y="100" font-family="Arial" font-size="8" fill="#8B4513" transform="rotate(-90 340 100)">1,90m</text>
+    
+    <!-- Sablières (structure horizontale) -->
+    <!-- Sablière haute inclinée (pente 8,1°) -->
+    <polygon points="56,25 326,35 326,41 56,31" fill="#8B4513" stroke="#654321" stroke-width="1"/>
+    
+    <!-- Sablière basse -->
+    <rect x="56" y="149" width="270" height="6" fill="#8B4513" stroke="#654321" stroke-width="1"/>
+    
+    <!-- Plancher surélevé -->
+    <rect x="56" y="145" width="270" height="8" fill="#DEB887" stroke="#CD853F" stroke-width="2"/>
+    <text x="191" y="135" text-anchor="middle" font-family="Arial" font-size="10" font-weight="bold">Plancher OSB 18mm</text>
+    <text x="191" y="165" text-anchor="middle" font-family="Arial" font-size="8" fill="#8B4513">Surélevé +10cm</text>
+    
+    <!-- Solives (structure interne indicative) -->
+    <line x1="80" y1="149" x2="80" y2="155" stroke="#CD853F" stroke-width="1"/>
+    <line x1="120" y1="149" x2="120" y2="155" stroke="#CD853F" stroke-width="1"/>
+    <line x1="160" y1="149" x2="160" y2="155" stroke="#CD853F" stroke-width="1"/>
+    <line x1="200" y1="149" x2="200" y2="155" stroke="#CD853F" stroke-width="1"/>
+    <line x1="240" y1="149" x2="240" y2="155" stroke="#CD853F" stroke-width="1"/>
+    <line x1="280" y1="149" x2="280" y2="155" stroke="#CD853F" stroke-width="1"/>
+    <text x="191" y="180" text-anchor="middle" font-family="Arial" font-size="8" fill="#CD853F">16 solives + 64 entretoises</text>
+    
+    <!-- Façade latérale droite (polycarbonate) -->
+    <rect x="58" y="35" width="265" height="110" fill="#FFFACD" stroke="#F0E68C" stroke-width="2" opacity="0.7"/>
+    <text x="191" y="90" text-anchor="middle" font-family="Arial" font-size="12" fill="#DAA520">Façade Polycarbonate Amovible</text>
+    <text x="191" y="105" text-anchor="middle" font-family="Arial" font-size="10" fill="#DAA520">Coulissement vertical ↕</text>
+    
+    <!-- Guides coulissement (rainures) -->
+    <line x1="58" y1="35" x2="58" y2="145" stroke="#8B4513" stroke-width="2"/>
+    <line x1="323" y1="35" x2="323" y2="145" stroke="#8B4513" stroke-width="2"/>
+    
+    <!-- Toiture mono-pente -->
+    <polygon points="53,25 329,35 329,31 53,21" fill="#90EE90" stroke="#228B22" stroke-width="2" opacity="0.8"/>
+    <text x="191" y="15" text-anchor="middle" font-family="Arial" font-size="11" fill="#006400">Toiture Polycarbonate Mobile</text>
+    
+    <!-- Indication pente -->
+    <path d="M 53 25 L 329 35" stroke="#FF0000" stroke-width="1" stroke-dasharray="2,2"/>
+    <text x="191" y="50" text-anchor="middle" font-family="Arial" font-size="9" fill="#FF0000">Pente 8,1° (20cm/140cm)</text>
+    
+    <!-- Flèche pente -->
+    <path d="M 280 30 L 320 33" stroke="#FF0000" stroke-width="1" marker-end="url(#arrowRed)"/>
+    <text x="300" y="45" text-anchor="middle" font-family="Arial" font-size="8" fill="#FF0000">↘ Évacuation</text>
+  </g>
+  
+  <!-- Dimensions -->
+  <!-- Profondeur cabane -->
+  <line x1="356" y1="380" x2="626" y2="380" stroke="#000" stroke-width="2"/>
+  <line x1="356" y1="375" x2="356" y2="385" stroke="#000" stroke-width="2"/>
+  <line x1="626" y1="375" x2="626" y2="385" stroke="#000" stroke-width="2"/>
+  <text x="491" y="395" text-anchor="middle" font-family="Arial" font-size="14" font-weight="bold">1,40 m</text>
+  
+  <!-- Hauteur façade avant -->
+  <line x1="340" y1="225" x2="340" y2="355" stroke="#000" stroke-width="1"/>
+  <line x1="335" y1="225" x2="345" y2="225" stroke="#000" stroke-width="1"/>
+  <line x1="335" y1="355" x2="345" y2="355" stroke="#000" stroke-width="1"/>
+  <text x="325" y="290" font-family="Arial" font-size="12" font-weight="bold" fill="#000" transform="rotate(-90 325 290)">2,10 m</text>
+  
+  <!-- Hauteur façade arrière -->
+  <line x1="640" y1="235" x2="640" y2="355" stroke="#666" stroke-width="1" stroke-dasharray="2,2"/>
+  <line x1="635" y1="235" x2="645" y2="235" stroke="#666" stroke-width="1"/>
+  <line x1="635" y1="355" x2="645" y2="355" stroke="#666" stroke-width="1"/>
+  <text x="655" y="295" font-family="Arial" font-size="11" font-weight="bold" fill="#666" transform="rotate(-90 655 295)">1,90 m</text>
+  
+  <!-- Différence hauteur (pente) -->
+  <line x1="350" y1="225" x2="620" y2="235" stroke="#FF0000" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="485" y="220" text-anchor="middle" font-family="Arial" font-size="10" fill="#FF0000">Δh = 20 cm</text>
+  
+  <!-- Position maison (point de vue) -->
+  <g transform="translate(50, 450)">
+    <rect x="0" y="0" width="80" height="50" fill="#D3D3D3" stroke="#A0A0A0" stroke-width="2"/>
+    <polygon points="0,0 40,0 80,0 40,-20" fill="#B22222"/>
+    <text x="40" y="-25" text-anchor="middle" font-family="Arial" font-size="10" font-weight="bold">MAISON</text>
+    <text x="40" y="65" text-anchor="middle" font-family="Arial" font-size="9" fill="#666">Vue latérale</text>
+  </g>
+  
+  <!-- Flèche distance -->
+  <path d="M 130 475 L 280 380" stroke="#4682B4" stroke-width="1" stroke-dasharray="5,3" marker-end="url(#arrowBlue)"/>
+  <text x="205" y="430" text-anchor="middle" font-family="Arial" font-size="10" fill="#4682B4">15-20m</text>
+  
+  <!-- Légende -->
+  <g transform="translate(700, 300)">
+    <rect x="0" y="0" width="280" height="280" fill="#f9f9f9" stroke="#ccc" stroke-width="1"/>
+    <text x="140" y="20" text-anchor="middle" font-family="Arial" font-size="14" font-weight="bold">VUE LATÉRALE DROITE</text>
+    
+    <rect x="10" y="35" width="12" height="8" fill="#8B4513"/>
+    <text x="28" y="42" font-family="Arial" font-size="10">Structure chêne (bastaings + sablières)</text>
+    
+    <rect x="10" y="50" width="12" height="8" fill="#FFFACD" stroke="#F0E68C" stroke-width="1"/>
+    <text x="28" y="57" font-family="Arial" font-size="10">Façade polycarbonate amovible</text>
+    
+    <rect x="10" y="65" width="12" height="8" fill="#90EE90"/>
+    <text x="28" y="72" font-family="Arial" font-size="10">Toiture polycarbonate mono-pente</text>
+    
+    <rect x="10" y="80" width="12" height="8" fill="#DEB887"/>
+    <text x="28" y="87" font-family="Arial" font-size="10">Plancher OSB surélevé +10cm</text>
+    
+    <rect x="10" y="95" width="12" height="8" fill="#808080"/>
+    <text x="28" y="102" font-family="Arial" font-size="10">Socles béton 12×12cm</text>
+    
+    <text x="10" y="120" font-family="Arial" font-size="11" font-weight="bold">CARACTÉRISTIQUES:</text>
+    <text x="10" y="135" font-family="Arial" font-size="9">• Profondeur: 1,40 m</text>
+    <text x="10" y="148" font-family="Arial" font-size="9">• Hauteur avant: 2,10 m</text>
+    <text x="10" y="161" font-family="Arial" font-size="9">• Hauteur arrière: 1,90 m</text>
+    <text x="10" y="174" font-family="Arial" font-size="9">• Pente: 8,1° (14,3%)</text>
+    <text x="10" y="187" font-family="Arial" font-size="9">• Différence: 20 cm sur 1,40 m</text>
+    
+    <text x="10" y="205" font-family="Arial" font-size="11" font-weight="bold">SYSTÈME MOBILE:</text>
+    <text x="10" y="220" font-family="Arial" font-size="9">↕ Façades: coulissement vertical</text>
+    <text x="10" y="233" font-family="Arial" font-size="9">↔ Toit: coulissement horizontal</text>
+    <text x="10" y="246" font-family="Arial" font-size="9">🔧 Maintenance: accès total</text>
+    
+    <text x="10" y="265" font-family="Arial" font-size="10" font-weight="bold" fill="#28a745">✅ Vue harmonieuse depuis maison</text>
+  </g>
+  
+  <!-- Flèche orientation -->
+  <g transform="translate(850, 100)">
+    <path d="M 0 20 L 10 0 L 20 20 L 10 15 Z" fill="#333"/>
+    <text x="10" y="35" text-anchor="middle" font-family="Arial" font-size="10">N</text>
+    <text x="30" y="15" font-family="Arial" font-size="9">Vue côté droit</text>
+  </g>
+  
+  <!-- Végétation -->
+  <g transform="translate(150, 500)">
+    <ellipse cx="0" cy="0" rx="20" ry="10" fill="#228B22" opacity="0.7"/>
+    <ellipse cx="0" cy="-5" rx="15" ry="8" fill="#90EE90"/>
+  </g>
+  
+  <g transform="translate(750, 520)">
+    <ellipse cx="0" cy="0" rx="25" ry="12" fill="#228B22" opacity="0.7"/>
+    <ellipse cx="0" cy="-6" rx="18" ry="9" fill="#90EE90"/>
+  </g>
+  
+  <!-- Gradients et marqueurs -->
+  <defs>
+    <linearGradient id="skyGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#87CEEB;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E0F6FF;stop-opacity:0.3" />
+    </linearGradient>
+    
+    <linearGradient id="groundGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#90EE90;stop-opacity:0.4" />
+      <stop offset="100%" style="stop-color:#228B22;stop-opacity:0.8" />
+    </linearGradient>
+    
+    <marker id="arrowRed" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L7,3 z" fill="#FF0000"/>
+    </marker>
+    
+    <marker id="arrowBlue" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L7,3 z" fill="#4682B4"/>
+    </marker>
+  </defs>
+  
+  <!-- Note de version -->
+  <text x="20" y="590" font-family="Arial" font-size="8" fill="#666">Cabane de Jardin - Vue Latérale SVG - Version 2.0 - Octobre 2025</text>
+  
+</svg>

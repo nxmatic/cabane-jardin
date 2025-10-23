@@ -1,0 +1,22 @@
+@startuml
+!theme plain
+scale 1:100
+
+' Sol et niveaux
+rectangle "Niveau Sol" as sol #lightgray
+rectangle "Plancher +10cm" as plancher #brown
+rectangle "Partie Aérienne Chêne" as aerien #burlywood
+rectangle "Partie Enterrée" as enterre #darkgreen
+
+' Dimensions
+note right of plancher : +10 cm du sol
+note right of enterre : 60-80 cm\nselon sol et climat
+
+' Options protection
+note bottom of enterre : Options protection :\n• Chêne + drainage renforcé\n• Protection zone critique\n• Essence hybride (châtaignier/chêne)
+
+aerien -[hidden]-> plancher
+plancher -[hidden]-> sol  
+sol -[hidden]-> enterre
+
+@enduml

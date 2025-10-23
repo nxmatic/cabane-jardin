@@ -1,0 +1,170 @@
+{
+  "metadata": {
+    "nom": "Cabane de Jardin",
+    "description": "Plan détaillé de la cabane de jardin",
+    "version": "1.0",
+    "date_creation": "2025-10-22",
+    "unite": "cm",
+    "echelle": "1:50"
+  },
+  "dimensions_generales": {
+    "longueur": 300,
+    "largeur": 200,
+    "hauteur_murs": 220,
+    "hauteur_faitage": 280,
+    "epaisseur_murs": 15
+  },
+  "fondations": {
+    "type": "plots_beton",
+    "plots": [
+      {"x": 0, "y": 0, "diametre": 30},
+      {"x": 300, "y": 0, "diametre": 30},
+      {"x": 0, "y": 200, "diametre": 30},
+      {"x": 300, "y": 200, "diametre": 30},
+      {"x": 150, "y": 0, "diametre": 30},
+      {"x": 150, "y": 200, "diametre": 30}
+    ],
+    "profondeur": 50
+  },
+  "structure": {
+    "ossature": "bois",
+    "section_poteaux": "7x7",
+    "section_sablières": "7x15",
+    "entraxe_poteaux": 60,
+    "poteaux": [
+      {"x": 0, "y": 0, "hauteur": 220},
+      {"x": 60, "y": 0, "hauteur": 220},
+      {"x": 120, "y": 0, "hauteur": 220},
+      {"x": 180, "y": 0, "hauteur": 220},
+      {"x": 240, "y": 0, "hauteur": 220},
+      {"x": 300, "y": 0, "hauteur": 220},
+      {"x": 0, "y": 200, "hauteur": 220},
+      {"x": 60, "y": 200, "hauteur": 220},
+      {"x": 120, "y": 200, "hauteur": 220},
+      {"x": 180, "y": 200, "hauteur": 220},
+      {"x": 240, "y": 200, "hauteur": 220},
+      {"x": 300, "y": 200, "hauteur": 220}
+    ]
+  },
+  "toiture": {
+    "type": "2_pans",
+    "pente": 30,
+    "debord_avant": 20,
+    "debord_arriere": 15,
+    "debord_lateral": 10,
+    "materiau": "tuiles_bitumees",
+    "chevrons": {
+      "section": "6x8",
+      "entraxe": 40
+    },
+    "faitage": {
+      "hauteur": 280
+    }
+  },
+  "ouvertures": {
+    "porte": {
+      "largeur": 80,
+      "hauteur": 200,
+      "position_x": 220,
+      "position_y": 0,
+      "sens_ouverture": "interieur",
+      "type": "simple_battant"
+    },
+    "fenetres": [
+      {
+        "id": "fenetre_1",
+        "largeur": 60,
+        "hauteur": 80,
+        "position_x": 120,
+        "position_y": 0,
+        "appui_hauteur": 100,
+        "type": "fixe"
+      },
+      {
+        "id": "fenetre_2",
+        "largeur": 40,
+        "hauteur": 60,
+        "position_x": 20,
+        "position_y": 200,
+        "appui_hauteur": 110,
+        "type": "ouvrant"
+      }
+    ]
+  },
+  "revetements": {
+    "exterieur": {
+      "murs": "bardage_bois",
+      "couleur": "lasure_chene",
+      "orientation_lames": "verticale"
+    },
+    "interieur": {
+      "murs": "lambris_pin",
+      "sol": "plancher_agglomere",
+      "plafond": "lambris_pin"
+    }
+  },
+  "amenagements": {
+    "electricite": {
+      "tableau": {"x": 280, "y": 180},
+      "prises": [
+        {"x": 50, "y": 20, "hauteur": 30},
+        {"x": 250, "y": 20, "hauteur": 30},
+        {"x": 280, "y": 180, "hauteur": 130}
+      ],
+      "eclairage": [
+        {"x": 150, "y": 100, "type": "plafonnier"}
+      ]
+    },
+    "rangements": [
+      {
+        "type": "etagere",
+        "position": {"x": 10, "y": 10},
+        "dimensions": {"largeur": 100, "profondeur": 30, "hauteur": 200}
+      },
+      {
+        "type": "etabli",
+        "position": {"x": 200, "y": 170},
+        "dimensions": {"largeur": 80, "profondeur": 40, "hauteur": 85}
+      }
+    ]
+  },
+  "materiaux": {
+    "bois_structure": {
+      "essence": "epicea",
+      "traitement": "classe_2",
+      "quantite_estimee": "2.5_m3"
+    },
+    "bardage": {
+      "essence": "pin",
+      "traitement": "autoclave",
+      "quantite_estimee": "25_m2"
+    },
+    "couverture": {
+      "type": "shingle_bitume",
+      "couleur": "rouge_brique",
+      "quantite_estimee": "18_m2"
+    }
+  },
+  "vues": [
+    {
+      "nom": "plan_masse",
+      "description": "Vue de dessus avec implantation",
+      "echelle": "1:100"
+    },
+    {
+      "nom": "plan_niveau",
+      "description": "Plan au niveau du sol",
+      "echelle": "1:50"
+    },
+    {
+      "nom": "elevation_facade",
+      "description": "Élévation façade principale",
+      "echelle": "1:50"
+    },
+    {
+      "nom": "coupe_longitudinale",
+      "description": "Coupe dans la longueur",
+      "echelle": "1:50"
+    }
+  ]
+}

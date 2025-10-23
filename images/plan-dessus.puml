@@ -1,0 +1,19 @@
+@startuml
+!theme plain
+scale 1:100
+
+rectangle "Cabane 350×140" as cabane {
+  rectangle "Porte 80×190" as porte #lightblue
+}
+
+note right of porte : Porte coulissante\nCôté gauche façade avant
+
+' Dimensions
+note top of cabane : 3,50 m
+note right of cabane : 1,40 m
+
+' Orientation
+note bottom : Façade avant (2,10m)
+note top : Façade arrière (1,90m)
+
+@enduml

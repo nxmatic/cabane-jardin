@@ -1,0 +1,9 @@
+{
+  "recommendations": [
+    "asciidoctor.asciidoctor-vscode",
+    "jebbs.plantuml",
+    "hediet.vscode-drawio",
+    "jock.svg",
+    "simonsiefke.svg-preview"
+  ]
+}

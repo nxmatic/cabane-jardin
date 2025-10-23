@@ -1,0 +1,21 @@
+@startuml
+!theme plain
+title Séquences d'Ouverture
+
+participant "Position Fermée" as ferme
+participant "Ouverture Arrière" as arr
+participant "Ouverture Avant" as av
+
+== Ouverture Façade Arrière ==
+ferme -> arr : 1. Coulisser toit vers l'ARRIÈRE\n2. Extraire façade arrière verticalement
+
+== Ouverture Façade Avant ==
+ferme -> av : 1. Remonter toit vers l'AVANT\n2. Extraire façade avant verticalement
+
+note over ferme : Position normale\nToit centré\nToutes façades en place
+
+note over arr : Accès arrière\nFaçade arrière extraite\nToit décalé vers arrière
+
+note over av : Accès avant\nFaçade avant extraite\nToit remonté vers avant
+
+@enduml

@@ -1,0 +1,18 @@
+@startuml
+!theme plain
+scale 1:50
+
+rectangle "Façade Arrière - 350×190" as facade {
+  rectangle "Polycarbonate" as poly #lightyellow
+}
+
+' Structure
+rectangle "Plancher surélevé +10cm" as plancher #lightgray
+
+plancher -[hidden]-> facade
+
+note top of facade : 3,50 m
+note right of facade : 1,90 m
+note right of plancher : +10 cm du sol
+
+@enduml
