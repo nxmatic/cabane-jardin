@@ -1,0 +1,23 @@
+= Guide des Notes - Projet Cabane
+:doctype: article
+:toc: left
+:icons: font
+
+IMPORTANT: Ce fichier est obsolète. Utiliser link:index.adoc[index.adoc] comme point d'entrée principal.
+
+== Redirection
+
+Pour accéder à la documentation des notes du projet :
+
+👉 *Point d'entrée principal* : link:index.adoc[*INDEX PRINCIPAL*]
+
+Le nouveau système de navigation centralisé dans `index.adoc` offre :
+
+* 📋 Liens directs vers tous les documents du projet
+* 🗂️ Navigation structurée par catégories  
+* ⚡ Accès rapide aux outils et commandes utiles
+* 📊 État actuel et spécifications finalisées
+* 🔧 Workflow recommandé pour nouvelles sessions
+
+---
+_Fichier maintenu pour compatibilité - Utiliser index.adoc comme référence principale_

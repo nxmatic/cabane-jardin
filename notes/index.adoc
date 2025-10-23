@@ -1,0 +1,138 @@
+= Index des Notes - Projet Cabane de Jardin
+:doctype: article
+:author: Projet Cabane
+:date: 2025-10-23
+:toc: left
+:toclevels: 2
+:toc-title: Navigation
+:numbered:
+:icons: font
+
+== Introduction
+
+Bienvenue dans l'espace de documentation du *Projet Cabane de Jardin*. Cette section centralise toutes les notes méthodologiques et références utiles pour optimiser le développement et la collaboration.
+
+== Documents Principaux
+
+=== Documentation Technique
+[cols="2,3,2"]
+|===
+|Document |Description |Lien
+
+|*Documentation Complète*
+|Spécifications techniques détaillées de la cabane avec diagrammes PlantUML intégrés
+|link:../cabane-jardin.adoc[cabane-jardin.adoc]
+
+|*Plans et Diagrammes*
+|Diagrammes PlantUML individuels (plan, élévations, coupes, détails)
+|link:../images/[Répertoire images/]
+
+|*Rendus 3D*
+|Perspectives SVG du projet (vue maison, latérale, arrière)
+|link:../perspective-cabane-maison.svg[Perspectives]
+|===
+
+== Notes Méthodologiques
+
+=== Collaboration et Développement
+[cols="2,3,2"]
+|===
+|Document |Description |Lien
+
+|*Guide Collaboration Copilot*
+|Méthodologie optimale pour travailler avec GitHub Copilot, patterns efficaces, bonnes pratiques
+|link:collaboration-copilot.adoc[collaboration-copilot.adoc]
+
+|*Template Prompts*
+|Structure recommandée pour nouvelles sessions de développement
+|link:collaboration-copilot.adoc#_template_pour_nouveaux_prompts[Template intégré]
+|===
+
+== Configuration et Outils
+
+=== Environnement de Développement
+[cols="2,3,2"]
+|===
+|Outil |Configuration |Référence
+
+|*Flox*
+|Environnement reproductible avec PlantUML
+|link:../flox.toml[flox.toml]
+
+|*VS Code*
+|Extensions AsciiDoc, PlantUML, SVG
+|link:../.vscode/extensions.json[extensions.json]
+
+|*Scripts*
+|Génération automatique des diagrammes
+|link:../generate-diagrams.sh[generate-diagrams.sh]
+|===
+
+== Accès Rapide
+
+=== Commandes Utiles
+
+[source,bash]
+----
+# Activer l'environnement de développement
+flox activate
+
+# Ouvrir le projet dans VS Code
+code .
+
+# Générer tous les diagrammes
+./generate-diagrams.sh
+
+# Consulter l'historique du projet
+git log --oneline --graph
+
+# Voir l'état actuel
+git status
+----
+
+=== Navigation Rapide
+* *Documentation principale* : `cabane-jardin.adoc`
+* *Guide collaboration* : `notes/collaboration-copilot.adoc`
+* *Historique Git* : `git log --oneline`
+* *Diagrammes sources* : `images/*.puml`
+* *Rendus visuels* : `*.svg`
+
+== Workflow Recommandé
+
+=== Pour Nouvelle Session
+. Lire `notes/collaboration-copilot.adoc`
+. Consulter l'état du projet : `git status` et `git log --oneline -5`
+. Ouvrir la documentation : `code cabane-jardin.adoc`
+. Utiliser le template de prompt documenté
+
+=== Pour Modifications
+. Identifier la section concernée dans `cabane-jardin.adoc`
+. Appliquer les modifications avec outils appropriés
+. Régénérer les diagrammes si nécessaire : `./generate-diagrams.sh`
+. Documenter les changements : commit Git descriptif
+
+=== Pour Validation
+. Prévisualiser dans VS Code (Ctrl+Shift+P → "AsciiDoc: Open Preview")
+. Vérifier la cohérence des diagrammes
+. Tester l'environnement : `flox activate`
+
+== État du Projet
+
+=== Version Actuelle
+[cols="1,3"]
+|===
+|Version |2.0 Équilibrée
+|Date |Octobre 2025
+|Statut |Documentation complète, prête pour consultation professionnelle
+|Fichiers |39 fichiers, 3305 lignes de documentation
+|===
+
+=== Spécifications Finalisées
+* ✅ Structure équilibrée (3 travées 1,17m)
+* ✅ Porte coulissante extérieure élargie (1,17m)
+* ✅ Système polycarbonate hybride optimisé
+* ✅ Fondations socles béton (durabilité)
+* ✅ Conformité réglementaire (4,90 m² < 5 m²)
+
+---
+_Index créé pour optimiser la navigation et les futures sessions de développement_
