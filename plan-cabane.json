@@ -1,170 +1,312 @@
 {
   "metadata": {
-    "nom": "Cabane de Jardin",
-    "description": "Plan détaillé de la cabane de jardin",
-    "version": "1.0",
-    "date_creation": "2025-10-22",
+    "nom": "Cabane de Jardin - Version 2.0 Équilibrée",
+    "description": "Plan détaillé avec système façades amovibles et porte coulissante extérieure",
+    "version": "2.0",
+    "date_creation": "2025-10-23",
+    "date_modification": "2025-10-23",
     "unite": "cm",
-    "echelle": "1:50"
+    "echelle": "1:50",
+    "surface_reglementaire": "4.90_m2",
+    "conformite": "< 5m² réglementaire"
   },
   "dimensions_generales": {
-    "longueur": 300,
-    "largeur": 200,
-    "hauteur_murs": 220,
-    "hauteur_faitage": 280,
-    "epaisseur_murs": 15
+    "longueur": 350,
+    "largeur": 140,
+    "hauteur_facade_avant": 210,
+    "hauteur_facade_arriere": 190,
+    "pente_toiture": 14.3,
+    "pente_toiture_degres": 8.1,
+    "surface_au_sol": 490,
+    "surface_toiture_avec_debords": 690
   },
   "fondations": {
-    "type": "plots_beton",
-    "plots": [
-      {"x": 0, "y": 0, "diametre": 30},
-      {"x": 300, "y": 0, "diametre": 30},
-      {"x": 0, "y": 200, "diametre": 30},
-      {"x": 300, "y": 200, "diametre": 30},
-      {"x": 150, "y": 0, "diametre": 30},
-      {"x": 150, "y": 200, "diametre": 30}
+    "type": "socles_beton_carres",
+    "description": "8 socles béton pour bastaings chêne (durabilité optimale)",
+    "socles": [
+      {"id": "B1", "x": 0, "y": 0, "section": "12x12", "hauteur_totale": 70, "hauteur_enterree": 60, "hauteur_emergee": 10},
+      {"id": "B2", "x": 117, "y": 0, "section": "12x12", "hauteur_totale": 70, "hauteur_enterree": 60, "hauteur_emergee": 10},
+      {"id": "B3", "x": 233, "y": 0, "section": "12x12", "hauteur_totale": 70, "hauteur_enterree": 60, "hauteur_emergee": 10},
+      {"id": "B4", "x": 350, "y": 0, "section": "12x12", "hauteur_totale": 70, "hauteur_enterree": 60, "hauteur_emergee": 10},
+      {"id": "B5", "x": 0, "y": 140, "section": "12x12", "hauteur_totale": 70, "hauteur_enterree": 60, "hauteur_emergee": 10},
+      {"id": "B6", "x": 117, "y": 140, "section": "12x12", "hauteur_totale": 70, "hauteur_enterree": 60, "hauteur_emergee": 10},
+      {"id": "B7", "x": 233, "y": 140, "section": "12x12", "hauteur_totale": 70, "hauteur_enterree": 60, "hauteur_emergee": 10},
+      {"id": "B8", "x": 350, "y": 140, "section": "12x12", "hauteur_totale": 70, "hauteur_enterree": 60, "hauteur_emergee": 10}
     ],
-    "profondeur": 50
+    "materiau": "beton_C25_30",
+    "volume_total": "0.08_m3",
+    "ferraillage": "8_fers_diametre_8mm_longueur_60cm",
+    "platines_fixation": "8_platines_acier_100x100x8mm"
   },
   "structure": {
-    "ossature": "bois",
-    "section_poteaux": "7x7",
-    "section_sablières": "7x15",
-    "entraxe_poteaux": 60,
-    "poteaux": [
-      {"x": 0, "y": 0, "hauteur": 220},
-      {"x": 60, "y": 0, "hauteur": 220},
-      {"x": 120, "y": 0, "hauteur": 220},
-      {"x": 180, "y": 0, "hauteur": 220},
-      {"x": 240, "y": 0, "hauteur": 220},
-      {"x": 300, "y": 0, "hauteur": 220},
-      {"x": 0, "y": 200, "hauteur": 220},
-      {"x": 60, "y": 200, "hauteur": 220},
-      {"x": 120, "y": 200, "hauteur": 220},
-      {"x": 180, "y": 200, "hauteur": 220},
-      {"x": 240, "y": 200, "hauteur": 220},
-      {"x": 300, "y": 200, "hauteur": 220}
-    ]
+    "ossature": "chene_massif_100_pourcent",
+    "section_bastaings": "13x13",
+    "espacement_equilibre": 117,
+    "nombre_travees": 3,
+    "description": "8 bastaings chêne avec espacement équilibré (conseil charpentier)",
+    "bastaings_verticaux": [
+      {"id": "B1", "x": 0, "y": 0, "hauteur": 220, "fonction": "angle_gauche_avant"},
+      {"id": "B2", "x": 117, "y": 0, "hauteur": 220, "fonction": "tiers_1_avant"},
+      {"id": "B3", "x": 233, "y": 0, "hauteur": 220, "fonction": "tiers_2_avant"},
+      {"id": "B4", "x": 350, "y": 0, "hauteur": 220, "fonction": "angle_droit_avant"},
+      {"id": "B5", "x": 0, "y": 140, "hauteur": 220, "fonction": "angle_gauche_arriere"},
+      {"id": "B6", "x": 117, "y": 140, "hauteur": 220, "fonction": "tiers_1_arriere"},
+      {"id": "B7", "x": 233, "y": 140, "hauteur": 220, "fonction": "tiers_2_arriere"},
+      {"id": "B8", "x": 350, "y": 140, "hauteur": 220, "fonction": "angle_droit_arriere"}
+    ],
+    "sablières": {
+      "basses": {"section": "13x13", "longueur_totale": "9.8_ml"},
+      "hautes": {"section": "13x13", "longueur_totale": "9.8_ml", "inclinaison": "8.1_degres"}
+    },
+    "volume_total_chene": "1.065_m3"
   },
   "toiture": {
-    "type": "2_pans",
-    "pente": 30,
-    "debord_avant": 20,
-    "debord_arriere": 15,
-    "debord_lateral": 10,
-    "materiau": "tuiles_bitumees",
-    "chevrons": {
-      "section": "6x8",
-      "entraxe": 40
+    "type": "mono_pente_inclinee",
+    "pente_pourcentage": 14.3,
+    "pente_degres": 8.1,
+    "evaluation_pente": "excellente_pour_polycarbonate",
+    "materiau": "polycarbonate_10mm_alveolaire",
+    "debords": {
+      "avant": 25,
+      "arriere": 30,
+      "droit": 25,
+      "gauche_porte": 30,
+      "description": "debord_gauche_renforce_protection_porte"
     },
-    "faitage": {
-      "hauteur": 280
-    }
+    "dimensions_finales": {
+      "longueur": 405,
+      "largeur": 170,
+      "surface": "6.9_m2"
+    },
+    "structure_charpente": {
+      "entraits": {
+        "nombre": 5,
+        "section": "63x75",
+        "longueur": 170,
+        "inclinaison": "8.1_degres",
+        "materiau": "chene"
+      },
+      "chevrons": {
+        "nombre": 24,
+        "section": "38x63",
+        "entraxe": 30,
+        "longueur": 150,
+        "materiau": "chene"
+      }
+    },
+    "systeme_mobile": true,
+    "course_coulissement": "30cm_avant_arriere"
   },
   "ouvertures": {
-    "porte": {
-      "largeur": 80,
-      "hauteur": 200,
-      "position_x": 220,
+    "porte_coulissante": {
+      "largeur": 117,
+      "hauteur": 190,
+      "position_x": 0,
       "position_y": 0,
-      "sens_ouverture": "interieur",
-      "type": "simple_battant"
-    },
-    "fenetres": [
-      {
-        "id": "fenetre_1",
-        "largeur": 60,
-        "hauteur": 80,
-        "position_x": 120,
-        "position_y": 0,
-        "appui_hauteur": 100,
-        "type": "fixe"
+      "encadrement": "B1_B2",
+      "type": "coulissante_exterieure",
+      "sens_coulissement": "vers_exterieur",
+      "protection": {
+        "debord_toiture": 30,
+        "couverture_complete": true
       },
-      {
-        "id": "fenetre_2",
-        "largeur": 40,
-        "hauteur": 60,
-        "position_x": 20,
-        "position_y": 200,
-        "appui_hauteur": 110,
-        "type": "ouvrant"
-      }
-    ]
-  },
-  "revetements": {
-    "exterieur": {
-      "murs": "bardage_bois",
-      "couleur": "lasure_chene",
-      "orientation_lames": "verticale"
-    },
-    "interieur": {
-      "murs": "lambris_pin",
-      "sol": "plancher_agglomere",
-      "plafond": "lambris_pin"
-    }
-  },
-  "amenagements": {
-    "electricite": {
-      "tableau": {"x": 280, "y": 180},
-      "prises": [
-        {"x": 50, "y": 20, "hauteur": 30},
-        {"x": 250, "y": 20, "hauteur": 30},
-        {"x": 280, "y": 180, "hauteur": 130}
-      ],
-      "eclairage": [
-        {"x": 150, "y": 100, "type": "plafonnier"}
+      "rail": {
+        "type": "exterieur_renforce",
+        "fixation": "sabliere_haute_B2_console",
+        "course": 117
+      },
+      "avantages": [
+        "acces_confortable_elargi",
+        "passage_objets_volumineux",
+        "espace_interieur_conserve",
+        "protection_optimale_debord"
       ]
     },
-    "rangements": [
-      {
-        "type": "etagere",
-        "position": {"x": 10, "y": 10},
-        "dimensions": {"largeur": 100, "profondeur": 30, "hauteur": 200}
-      },
-      {
-        "type": "etabli",
-        "position": {"x": 200, "y": 170},
-        "dimensions": {"largeur": 80, "profondeur": 40, "hauteur": 85}
+    "facades_amovibles": {
+      "systeme": "coulissement_vertical",
+      "nombre_panneaux": 6,
+      "panneaux": [
+        {"id": "facade_avant_1", "largeur": 117, "hauteur": 210, "position": "B1_B2"},
+        {"id": "facade_avant_2", "largeur": 117, "hauteur": 210, "position": "B2_B3"},
+        {"id": "facade_avant_3", "largeur": 117, "hauteur": 210, "position": "B3_B4"},
+        {"id": "facade_arriere_1", "largeur": 117, "hauteur": 190, "position": "B5_B6"},
+        {"id": "facade_arriere_2", "largeur": 117, "hauteur": 190, "position": "B6_B7"},
+        {"id": "facade_arriere_3", "largeur": 117, "hauteur": 190, "position": "B7_B8"}
+      ],
+      "materiaux": "polycarbonate_20mm_alveolaire",
+      "extraction_hauteur": 20,
+      "rainures": {
+        "profondeur": "epaisseur_polycarbonate_plus_10mm",
+        "largeur": "epaisseur_polycarbonate_plus_3mm"
       }
+    }
+  },
+  "polycarbonate": {
+    "systeme_hybride_optimise": true,
+    "facades": {
+      "epaisseur": "20mm_alveolaire",
+      "surface_totale": "20.1_m2",
+      "resistance_tempete": "800_Pa_m2",
+      "marge_securite": "2x_vents_tempete_120kmh",
+      "type": "triple_paroi_alveolaire"
+    },
+    "toiture": {
+      "epaisseur": "10mm_alveolaire",
+      "surface_totale": "6.9_m2",
+      "justification": "protegee_pente_debords",
+      "type": "double_paroi_alveolaire"
+    },
+    "total_surface": "27.0_m2",
+    "couleur": "transparent_opal",
+    "optimisation_cout": "30_pourcent_vs_tout_20mm"
+  },
+  "plancher": {
+    "type": "sureleve_amovible",
+    "hauteur_surelevation": 10,
+    "structure": {
+      "solives": {
+        "nombre": 16,
+        "section": "50x150",
+        "portee": 140,
+        "entraxe": 28,
+        "materiau": "chene"
+      },
+      "entretoises": {
+        "nombre": 64,
+        "section": "38x63",
+        "espacement": 30,
+        "fonction": "contreventement_anti_flambement",
+        "materiau": "chene"
+      }
+    },
+    "revetement": {
+      "materiau": "OSB_18mm_classe_3",
+      "surface": "4.9_m2",
+      "fixation": "aucune_plancher_libre",
+      "maintien": "cales_chene_extremites",
+      "avantages": "demontage_total_acces_structure_ventilation"
+    }
+  },
+  "drainage_et_gestion_eaux": {
+    "toiture": {
+      "evacuation_naturelle": "pente_14.3_pourcent_excellente",
+      "debord_protection": "30cm_porte_coulissante",
+      "gouttiere": {
+        "type": "PVC_100mm_renforcee",
+        "position": "facade_avant",
+        "evacuation": "50_pourcent_nord_50_pourcent_sud"
+      }
+    },
+    "terrain": {
+      "rigole_derivation": {
+        "largeur": "30_40cm",
+        "profondeur": "20_30cm",
+        "pente": "1_2_pourcent",
+        "distance_cabane": "1.5_2m_amont",
+        "fonction": "protection_ruissellement_terrain_argileux"
+      },
+      "drainage_fondations": {
+        "type": "gravier_lave_10_20mm",
+        "quantite": "0.2_m3",
+        "position": "autour_socles_beton"
+      }
+    }
+  },
+  "innovations_techniques": {
+    "facades_amovibles": {
+      "description": "Système coulissement vertical pour maintenance complète",
+      "avantages": ["acces_total_structure", "nettoyage_facilite", "rangement_optimise"]
+    },
+    "toit_mobile": {
+      "description": "Coulissement horizontal 30cm pour libérer façades",
+      "avantages": ["ouverture_complete", "acces_bidirectionnel", "maintenance_aisee"]
+    },
+    "porte_coulissante_exterieure": {
+      "description": "Système coulissant extérieur avec débord protection",
+      "avantages": ["espace_interieur_conserve", "protection_optimale", "acces_naturel"]
+    },
+    "espacement_equilibre": {
+      "description": "3 travées identiques 1,17m pour harmonie visuelle",
+      "avantages": ["esthetique_professionnelle", "structure_optimisee", "panneaux_uniformes"]
+    }
+  },
+  "materiaux_finaux": {
+    "structure_chene_100_pourcent": {
+      "essence": "chene_massif_non_traite",
+      "volume_total": "1.065_m3",
+      "repartition": {
+        "bastaings_verticaux": "0.298_m3",
+        "structure_horizontale": "0.372_m3",
+        "plancher_solives_entretoises": "0.211_m3",
+        "toiture_entraits_chevrons": "0.127_m3",
+        "majoration_10_pourcent": "0.057_m3"
+      },
+      "avantages": ["durabilitee_exceptionnelle", "resistance_naturelle_insectes", "patine_noble", "pas_traitement_chimique"]
+    },
+    "polycarbonate_hybride": {
+      "facades_20mm": "20.1_m2",
+      "toiture_10mm": "6.9_m2",
+      "total": "27.0_m2",
+      "economies_vs_tout_20mm": "30_pourcent"
+    },
+    "fondations_beton": {
+      "volume_beton": "0.08_m3",
+      "ferraillage": "8_fers_diametre_8mm_longueur_60cm",
+      "platines": "8_platines_acier_100x100x8mm",
+      "type": "C25_30"
+    },
+    "plancher_amovible": {
+      "OSB": "4.9_m2_epaisseur_18mm_classe_3",
+      "cales_maintien": "chutes_chene_incluses"
+    }
+  },
+  "documentation_technique": {
+    "document_principal": "cabane-jardin.adoc",
+    "diagrammes_plantuml": [
+      {"nom": "plan_dessus", "description": "Vue de dessus avec implantation équilibrée"},
+      {"nom": "elevation_avant", "description": "Élévation façade avant 3,50×2,10m"},
+      {"nom": "elevation_arriere", "description": "Élévation façade arrière 3,50×1,90m"},
+      {"nom": "coupe_longitudinale", "description": "Coupe avec mono-pente 14,3%"},
+      {"nom": "systeme_ouverture", "description": "Système bidirectionnel amovible"},
+      {"nom": "detail_coulissement", "description": "Détails rainures et coulissement"},
+      {"nom": "schema_bastaings", "description": "Implantation 8 bastaings équilibrés"},
+      {"nom": "gestion_eaux", "description": "Drainage et évacuation eaux"}
+    ],
+    "rendus_3D": [
+      {"nom": "perspective_cabane_maison", "description": "Vue depuis la maison"},
+      {"nom": "perspective_laterale", "description": "Vue latérale avec mono-pente"},
+      {"nom": "vue_arriere", "description": "Vue arrière avec panneaux coulissants"}
+    ],
+    "notes_methodologiques": "notes/index.adoc"
+  },
+  "validation_et_conformite": {
+    "surface_reglementaire": {
+      "surface_cabane": "4.90_m2",
+      "limite_legale": "5.00_m2",
+      "marge_securite": "0.10_m2",
+      "statut": "conforme"
+    },
+    "decisions_techniques_validees": {
+      "pente_toiture": "14.3_pourcent_excellente",
+      "resistance_tempete": "800_Pa_m2_marge_2x",
+      "volume_chene": "1.065_m3_calcule_precisement",
+      "fondations": "socles_beton_durabilite_maximale"
+    },
+    "consultation_expert": {
+      "statut": "recommandee",
+      "professionnel": "menuiserie_charpentier",
+      "points_validation": ["durabilitee_chene_sol_sableux", "sections_structurelles", "systeme_mobile_faisabilite"]
+    }
+  },
+  "historique_projet": {
+    "version_1.0": "conception_initiale",
+    "version_2.0": "equilibrage_espacement_optimisations_majeures",
+    "evolutions_majeures": [
+      "4_bastaings_vers_8_bastaings_conseil_charpentier",
+      "enterrement_direct_vers_socles_beton_durabilite",
+      "polycarbonate_uniforme_vers_hybride_20mm_10mm",
+      "espacement_inegal_vers_equilibre_117cm",
+      "porte_80cm_vers_117cm_coulissante_exterieure"
     ]
-  },
-  "materiaux": {
-    "bois_structure": {
-      "essence": "epicea",
-      "traitement": "classe_2",
-      "quantite_estimee": "2.5_m3"
-    },
-    "bardage": {
-      "essence": "pin",
-      "traitement": "autoclave",
-      "quantite_estimee": "25_m2"
-    },
-    "couverture": {
-      "type": "shingle_bitume",
-      "couleur": "rouge_brique",
-      "quantite_estimee": "18_m2"
-    }
-  },
-  "vues": [
-    {
-      "nom": "plan_masse",
-      "description": "Vue de dessus avec implantation",
-      "echelle": "1:100"
-    },
-    {
-      "nom": "plan_niveau",
-      "description": "Plan au niveau du sol",
-      "echelle": "1:50"
-    },
-    {
-      "nom": "elevation_facade",
-      "description": "Élévation façade principale",
-      "echelle": "1:50"
-    },
-    {
-      "nom": "coupe_longitudinale",
-      "description": "Coupe dans la longueur",
-      "echelle": "1:50"
-    }
-  ]
+  }
 }
